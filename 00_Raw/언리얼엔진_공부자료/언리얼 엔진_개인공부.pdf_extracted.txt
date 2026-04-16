@@ -1,0 +1,11 @@
+--- Origin: 언리얼 엔진_개인공부.pdf ---
+언리얼 엔진
+
+OpenColor(OCIO)
+플러그인 설치해야 제대로 돌아감
+
+Sun Position 
+Calculator
+
+UI 설정(4K UHD)
+1 - 1.25 ㄱㄱ

@@ -1,0 +1,71 @@
+--- Origin: 0908.pptx ---
+0908
+안제현
+깔끔하게 예쁘게 렌더가 잘 걸린 상태를 지향하며...
+
+[Cinematic..]
+1. 화면비율 / Aspect ratio - 2.39 : 1
+2. Lens Simulation
+(Color Grading, vigneting - Bloom, Glare, Chromatic Aberation, Tone Mapping)
+
+3.Film Look Simulation
+(Focal Length, Aperture / Bokeh, FilmBack/Sensor Size, Depth Of Field, Lens Distortion, Lens Flare, 
+[Unreal 5]
+1. Lumen : Realtime Dynamic 환경에 최적화 된 Global Illumination / Reflection System
+- 거대한 World Lighting 은 성능 저하가 있을 수 있다.
+- 작은 그림자, 미세한 반사(고주파) - 디테일한 표현에 한계가 있다.
+- PC / Console 전용 = 모바일 미지원
+- 기존 Render PipeLine의 Light Bake 불필요
+
+2. Nanite
+- Virtualized Geometry System
+- High Polygon Mesh를 실시간 / 효율적으로 Rendering
+- LOD(level Of Detail) 불필요
+- 영화수준의 Sculpt / Photo Scan Data 를 실시간 처리
+3. Mesh 
+- Static Mesh : 고정된 Mesh(변형되지 않은) - 가장 기본적인 Mesh
+- Skeletal Mesh : Rigging (Amature) Bone / Animation이 되는 Mesh
+- ISM (Instanced Static Mesh) : 동일한 Mesh 반복
+
+Landscape Program
+: Gaea
+[용어 정리]
+1. Project : UE 작업의 최상위 단위
+2. BluePrint : Visual Scripting
+3. Object : Unreal Class의 기본 단위 / World에 배치되지 않고 메모리 상에 존재함.
+4. Unreal Class - Object의 설계도 - [C++(Cpp)], BP(BluePrint)
+5. Actor : World에 배치 가능한 Actor - Transform Componenet를 가진다.
+[Componenent] : 장치 - Actor에 기능을 추가하는 요소 EX) Mesh, Camera, Light
+
+6. Level - Map, Actor들이 배치되는 공간 / World - Level들의 묶음(여러 Level을 포함)
+7. Compile : 작업한 내용을 실행 가능한 상태로 변환하는 과정 - C++, BluePrint를 기계화로 변환하는 과정. 
+8. Casting(형변환) : 데이터 타입을 변환한다. - 자료들이 호환가능할 때 변환 가능
+
+[Navigating]
+LMB
+LMB + Drag : 전후 이동 / 좌우 회전
+LMB / RMB + WASDQE : 카메라 이동 / Flying Mode
+LMB / RMB + Mouse Wheel : 이동 속도 조절
+MMB + Drag : Panning
+RMB : 카메라 Rotation
+
+[보조키 조합]
+Alt + LMB Drag : 선택 Actor 중심 Orbit
+Alt + MMB Drag : Camera Pan
+Alt + RMB Drag : 선택 Actor 중심 Zoom In, Out
+Select Actor + Gizmo +Shift + LMB Drag : 선택 Actor와 함께 이동
+Ctrl + MMB Drag
+Toggle World / Coordinate System : Ctrl + `
+
+Focusing / View
+F : Focus
+OutLiner Actor Dbi Click : Focus
+Z / C : Temporal Focal Length
+G : Overlay view / not
+Ctrl + D : Copy
+
+[팁]
+1. 블렌더와는 다른 방향 축을 사용한다. 
+2. Object가 Z축으로 올려진 상태에서 선택 후 END 키 입력 : 바로 밑에 Object로 붙여짐.
+1. 객체에 대한 깁중.
+2. 

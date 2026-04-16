@@ -1,0 +1,35 @@
+--- Origin: 0911.pptx ---
+0911
+언리얼얼
+Light, Mobility, Static, Stationary, @Movable
+[조명 강도 단위 정리]
+칸델라(Cd) : 광도 = 특정 방향으로 방출되는 빛 강도 = 손전등
+루멘(Lm) : 광속 = 광원이 방출하는 빛의 전체 양 = LED 같은 (전구의 밝기)
+럭스(Lx) : 조도 = 단위 면적의 도달하는 빛의 양(1 Lx = 1제곱미터에 도달하는 빛의 양 = 특정 공간의 조도가 몇 ~ Lx다)
+니트(Nit) : 휘도 = 표면/화면에 보이는 밝기 = 모니터
+데칼(Decal) - Material Domain : Deferred
+Decal - Blend Mode : Translucent
+
+[Post Process Volume(PPV)]
+Bloom 
+Exposure - Manual, Compensation
+Chromatic Aberration, Dirk Mask, Lens Flare, Depth of Field
+Settings : Infinite Extent(Unbound)
+
+[Color Grading]
+Temperature, Global, Shadow, Midtones, Highlights, Miscellaneous
+
+[God`s Ray] = Volume Light
+Directional Light, Exponential Height Fog
+
+Sub Level
+
+Ctrl Spacebar : Content Drawer Open
+
+[MM : Master Material]
+Mobility - Movable로 변경
+[Post Process Volume(PPV)]
+[Color Grading]
+[CineCameraActor]
+[Directional Light]
+[Exponential Height Fog]

@@ -1,0 +1,26 @@
+25.08.19 화
+
+[메모]
+1. texture paint mode 사용법 잊지 말자아...
+2. 
+
+
+
+[팁]
+[Compositer node] 
+1. Bokeh image : 직접 보케가 될 이미지의 모양을 수정할 수 있다.
+2. Bokeh input : 외부에서 보케가 될 이미지를 가져온다.
+3. glare node와 함께 응용이 가능하다. - 빛 번짐(Glare)이 발생해야만 Bokeh가 발생 가능
+4. 
+
+
+
+[단축키]
+
+
+
+
+[단어]
+1. fresnel : 주파수
+2. glare : 환한 빛, 빛 번짐
+3. 

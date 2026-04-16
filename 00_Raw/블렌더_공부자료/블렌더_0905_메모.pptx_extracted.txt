@@ -1,0 +1,16 @@
+--- Origin: 블렌더_0905_메모.pptx ---
+0905 블렌더
+92017724 안제현. 아직 학생이다. 공부해라.
+Auto merge, Live Unwrap 기능
+Auto merge
+: 자동적으로 떼어질 것같은 부위를 접합시키는 기능
+
+Live Unwrap
+: Mark seam하는 즉시 바로 적용된다.
+요철재질 4형제(Fresnel, Ambient, Pointless, 
+Fresnel Material.: 두 개의 재질을 합쳐서 규칙적으로 내적 반사를 적용시킨다.
+Ambient Oculusion: 한장의 채널들을 각각 적용시키는 방법
+Pointless : 내부산란효과를 적용하여 subsurface와는 다르게 적용하고자 하는 곳을 부분적으로 산란하는 것이 가능하다.
+BevelNormalDotProduct: 내부 산란의 적용도, 분포도를 수치적으로 조절 - 앰비언트 오큘루젼과는 다른 방식이다
+팁
+위치 다시 지정해주고 적용하면 원래 적용했던 드라이브가 사라지지 않고했던 그대로 적용된다.

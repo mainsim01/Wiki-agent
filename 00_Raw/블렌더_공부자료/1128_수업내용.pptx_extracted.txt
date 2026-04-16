@@ -1,0 +1,30 @@
+--- Origin: 1128_수업내용.pptx ---
+1128
+블렌더
+1. Render - Curves - Strnad-> Strip 으로 변경해서 보면 머리 굵기의 차이를 눈으로 확인 할 수 있다.
+2. Game Rig Tools 사이트 - Blender To Unreal :  사이트에서 다운로드한 후 블렌더 프리페어런스 탭에서 Zip 파일 그대로 다운로드 하면 사용 가능.
+3. Rig Select : 원하는 모양과 형태, 사용방식에 따라 자유롭게 리그를 선택해서 작업할 수 있다.
+4. Joint Tweak : 세부적인 관절 조절 가능. 껐다 켰다 버튼 눌러서 가능.
+5. Groom Exporter site : 헤어 매쉬를 내보내기 할 수 있는 사이트(외부 애드 온). 설치방법 동일
+7. 헤어 매쉬를 내보내기 할 때 언리얼과 같이 스케일을 맞춰야 한다.
+6. Groom Exporter SideBar Statue
+
+1. 헤어 매쉬 선택(커브).
+2. Strand 패널에서 설정한 헤어UV 맵 선택.
+3. 데이터 프로퍼티스에서 컬러, 러프니스, 레디우스 만든 후에 사이드 바의 버텍스 패널에서 각각의 맞는 형식으로 연결해준다.
+4. 완료 된 후에 Button Export를 한다.
+8. 이걸 설치해야 블렌더에서 내보낸 헤어 매쉬를 가져올 수 있다. 
+9. Hair Width : 머리 굵기 조절
+10. 선택한 매쉬를 토대로 블루프린트를 만들어줘.
+11. 그룸 애셋을 선택 - Create Binding - 스켈레탈 매쉬에 그룸 애샛을 적용한 ‘Groom Binding Mesh’ 추가
+12. 블루프린트 패널 - 컴포넌트 창에 ‘그롬’을 생성 - 제작한 헤어 그롬 애샛 입력.
+13. Create Material
+-1. blend Mode - Default Lit -> Hair
+-2. Usage - Used with Hair Strands - 체크
+
+13-1. BluePrints
+-1. Material Connect
+-2. Base Color 입맛에 맞게 지정.
+14. Animation Sequence - Retarget Animations - Target Source - 원하는 것 지정 - Select Animation - Export
+15. Groom - Physics - 수치 값 내 맘대로 조정
+16. Preferences - Keymap - Pie menu on Drag

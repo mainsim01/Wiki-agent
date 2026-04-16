@@ -1,0 +1,52 @@
+25.08.12 화
+
+
+텍스쳐 사이트
+1. CG book case 
+2. Free PBR materials 
+3. ambientsCG 
+4. Blender.Kit
+5. Texture Ninja 
+6. PBR PX
+7. 3D assets.one
+
+
+[메모]
+1. 오브젝트 모드엣 원하는 축의 길이 크기를 제한하여 설정가능(제한, 잠금기능)
+
+[-커튼 만들 때- Cloth를 사용할 때]
+
+1. cloth - self collisions : 천 재질의 물체들이 서로를 투과하지 않고 작동한다.
+(이 수치를 조절하여 재질끼리 닿지 않을 거리를 조절할 수 있다.)
+2. physics 모디파이어를 다중으로 적용시킬 수 있다.
+3. 
+
+[팁]
+1. field의 드라이브 값을 조정하여 - 활성화하여 움직임 가능
+2. displacement node mapping에서 움직임을 timeline과 연계하여 구현하는 것이 가능하다.
+3. 
+
+
+[단어]
+Glare : 환한
+Ambient : 주변위, 잔잔한
+Diffuse : 난반사
+Principle : 기본, 원칙 - 기초, 기본
+Surbsurface : 표면의
+Specular : 반사면(거울의)
+Sheen : 윤기, 광택
+
+
+[단축키]
+1. Alt + S : 슈링크 앤 팩트 - 두께를 조절하기에 용이한 기능
+2. [스컬프트 모드] shift : 평탄화
+                       ctrl : 반대로 움직임
+                       좌클릭 : 각 기능의 활성화
+3. 
+
+
+
+
+
+
+

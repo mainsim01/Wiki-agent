@@ -1,0 +1,43 @@
+25.07.31 목
+
+집 가서 shader editer mode 연습하기. - 이것저것 건드려보며 어떻게 변화하는지 명치은 무엇을 의미하는지 어떻게 texture에 적용 시키는지 확인하기.
+
+
+ [메모]
+1. UV에서 packing까지 완료하면 작업 준비가 되는 상태다.
+2. 그림을 그리는 청사진 : UV
+3. Shader editer mode에서 와이어로 base color를 연결해야 적용 가능
+4. Interner data : 내부 데이터, externer data : 외부 데이터 
+5. Texture Image Data 작업 시에 별도의 저장 필요 - Image editer에서 저장
+6. Pinterest 잘 보자아~
+7. surface와 enviroments color를 잘 활용하여 실제와 같은 색을 도출해낼 수 있음.
+8. Gradiante는 수직으로 적용하는 것이 유용하다. - 가장 깔끔한 이미지 획득 가능
+9. Mask : 원하는 고에만 칠
+10. 반사에는 주변 환경이 중요하다 - 주변 환경 설정이 중요하다 - 반사의 티가 나야한다.
+11. Node line의 가독성이 높아야 한다(매우 중요)
+12. Poly.haven에서 CCO가 가리키는 값(Author 칸 위치)은 저작권으로부터 자유롭다는 뜻이다.
+
+ [Shade editer mode를 이해하기 위한 정리]
+1. Shader editer mode에서 좌측에서 우측으로 node를 연결해서 최종적인 값을 연산해내는 과정이다
+2. 
+ [UV]
+1. UV - Average island scale : uv 사이즈 값을 일정한 값으로 도출해줌
+2. UV - Pack islands : 
+ {concave : 오목함수, 정교한 값 도출, 알뜰한 공간 사용 가능, 느린 정보 연산 
+  convex : 볼록함수, 빠른 연산, 알뜰한 공간 사용은 아님 
+  Bounding box : 빠르고 정확도 떨어짐, 수직 수평 사각형으로 연산}
+ { margin : islands간의 거리 조절 }
+ 
+ [단축키]
+
+
+ [팁]
+1. vertex bevel 적용 후 modifire에서 screw를 적용한 후, face 체크를 한 상태에서 fill 혹은 calculate 적용 했을 때 붉은 면 발생하는 상황 식별 시에 vertex를 옮겨서 문제 해결 가능하다.
+
+ [shader editer mode] 
+1. shader editer mode - Ctrl + shift + 좌클릭 : 결과를 바로 적용
+2. Ctrl + shift + 우클릭 유지 드래그 : Mix 옵션 적용
+3. Ctrl + T : Mapping, Texturing 모드 오픈
+4. Principled BSDP 선택 후 - Ctrl + Shift + T : 완전히 정리 된 상태에서 texture를 입히는 과정(정말 유용하다)
+5. Value : 정비율 설정 - Mapping에서 기능
+6. 

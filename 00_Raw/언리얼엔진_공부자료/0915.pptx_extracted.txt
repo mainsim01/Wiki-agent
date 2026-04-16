@@ -1,0 +1,18 @@
+--- Origin: 0915.pptx ---
+0915
+언리얼얼
+1. F4 : 블렌더 파일 메뉴 오픈
+2. Shift 클릭 앤 드래그(오브젝트에게) : 페어런츠 활성화
+
+
+Bottom
+Neck
+Fan
+Socket - 부모에게
+선택 후 V : 스냅핑 기능 On - 잘 안된다.
+1. Socket : -Empty - [Socket, SOCKET, Socket_Name]
+2. Empty to parent Mesh Object
+네이밍을 제대로 하자. 반드시(잘못된 네이밍은 프로그램이 읽을 수 없는 파일이 된다.)
+Roll pitch Yaw
+
+블렌더 - 언리얼 파일 구성 요소 변경 값

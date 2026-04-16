@@ -1,0 +1,36 @@
+25.08.13 수
+
+
+{선명할정도로 프로젝트를 구상해오는 것(주말동안의 할 일)}
+1. 프로젝트 주제
+2. 레퍼런스 이미지, 영상
+- 문서 양식에 맞게 작성
+
+
+[메모]
+- compositer mode - 
+1. file output : 렌더된 파일의 경로와 진행상황, 결과를 깜끔하게 표기 및 저장 가능
+2. 
+
+[팁]
+
+
+
+
+[단축키]
+
+V : 분리
+Y : 또다른 분리
+Ctrl Shift R : 이중 베벨 - even 체크하기
+
+set origin to 3D cursor
+indivisual origins : 오브젝트의 중점을 기준으로 변형
+
+snap target for indivisual elements : 선택한 면에 면을 맞춘다 - snap 기능 -
+
+Bridge edge loops : Alt E, Ctrl E
+Ctrl J : 오브젝트 2개를 하나로 합친다 - 단, 부모형제 효과처럼 하나의 오브젝트 안에 들어가 있지는 않다.
+Ctrl Alt 좌클릭 (edge) : 링 셀렉트 - 반지모양의 edge를 선택
+
+
+

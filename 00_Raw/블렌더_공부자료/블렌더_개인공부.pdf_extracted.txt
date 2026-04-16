@@ -1,0 +1,6 @@
+--- Origin: 블렌더_개인공부.pdf ---
+블렌더
+
+깔끔한 면 Extrude 가능!
+cm, mm 전환
+Edge Crease - Export : 섭디 적용해도 문제없이 가동됨

@@ -1,0 +1,2196 @@
+
+======================
+TOPIC: 블렌더_공부자료
+======================
+
+--- DATE/SOURCE: 1127_수업내용.pptx_extracted.txt ---
+--- Origin: 1127_수업내용.pptx ---
+1127
+블렌더
+
+--- DATE/SOURCE: 1128_수업내용.pptx_extracted.txt ---
+--- Origin: 1128_수업내용.pptx ---
+1128
+블렌더
+1. Render - Curves - Strnad-> Strip 으로 변경해서 보면 머리 굵기의 차이를 눈으로 확인 할 수 있다.
+2. Game Rig Tools 사이트 - Blender To Unreal :  사이트에서 다운로드한 후 블렌더 프리페어런스 탭에서 Zip 파일 그대로 다운로드 하면 사용 가능.
+3. Rig Select : 원하는 모양과 형태, 사용방식에 따라 자유롭게 리그를 선택해서 작업할 수 있다.
+4. Joint Tweak : 세부적인 관절 조절 가능. 껐다 켰다 버튼 눌러서 가능.
+5. Groom Exporter site : 헤어 매쉬를 내보내기 할 수 있는 사이트(외부 애드 온). 설치방법 동일
+7. 헤어 매쉬를 내보내기 할 때 언리얼과 같이 스케일을 맞춰야 한다.
+6. Groom Exporter SideBar Statue
+
+1. 헤어 매쉬 선택(커브).
+2. Strand 패널에서 설정한 헤어UV 맵 선택.
+3. 데이터 프로퍼티스에서 컬러, 러프니스, 레디우스 만든 후에 사이드 바의 버텍스 패널에서 각각의 맞는 형식으로 연결해준다.
+4. 완료 된 후에 Button Export를 한다.
+8. 이걸 설치해야 블렌더에서 내보낸 헤어 매쉬를 가져올 수 있다. 
+9. Hair Width : 머리 굵기 조절
+10. 선택한 매쉬를 토대로 블루프린트를 만들어줘.
+11. 그룸 애셋을 선택 - Create Binding - 스켈레탈 매쉬에 그룸 애샛을 적용한 ‘Groom Binding Mesh’ 추가
+12. 블루프린트 패널 - 컴포넌트 창에 ‘그롬’을 생성 - 제작한 헤어 그롬 애샛 입력.
+13. Create Material
+-1. blend Mode - Default Lit -> Hair
+-2. Usage - Used with Hair Strands - 체크
+
+13-1. BluePrints
+-1. Material Connect
+-2. Base Color 입맛에 맞게 지정.
+14. Animation Sequence - Retarget Animations - Target Source - 원하는 것 지정 - Select Animation - Export
+15. Groom - Physics - 수치 값 내 맘대로 조정
+16. Preferences - Keymap - Pie menu on Drag
+
+--- DATE/SOURCE: 1201_수업내용.pptx_extracted.txt ---
+--- Origin: 1201_수업내용.pptx ---
+1201
+블렌더.
+2. 우클릭으로 꺼낸다. 스켈레탈 매쉬 더블클릭.
+1. 블루프린트에서 창이 작아서 모든 시미터리가 보이지 않을 때 창을 활성화해서 보이게 할 수 있다.
+3. 스켈레톤 매쉬로 들어가서 원하는 부위의 소켓을 새로 생성해야 한다.
+4. 프리뷰를 통해서 내가 붙이고자 하는 오브젝트의 미리보기를 할 수 있다.
+5. 마지막으로 매쉬 소켓을 만들고 난 후 붙이고자 하는 매쉬의 상태를 Movable로 바꿔야 동작이 된다.  그 후에 원하는 부위에 어태치를 해주자.
+
+--- DATE/SOURCE: 1202_수업내용.pptx_extracted.txt ---
+--- Origin: 1202_수업내용.pptx ---
+1202
+블렌더어
+1. Ctrl + P : 페어런트
+2. Ctrl + P : 페어런트 오토매틱. 보통의 본 리깅 기능
+블렌더
+3. 스켈레탈 매쉬에서 생성한 애니메이션 블루프린트를 연결. Rigid Body로 사용하겠다는 의미. 검색창에 Post 검색해서 빠르게 찾기.
+4. Animation Blueprints 에서 소켓 창을 열어서 모든 본을 다 보기를 활성화하면 모든 본을 다 볼 수 있다. 여기서 바디와 연결된 본들을 확인 할 수 있고 그렇지 않은 본들이 있다면 연결되지 않아서 움직이지 않으니 연결해주는 작업을 수동으로 한다...
+언리얼
+5. Animation Blueprints 
+- 블루프린트에 고정형 바디(리기드 바디)를 추가해서 동작할 수 있도록 구성한다.
+6. Animation Blueprints 
+- 캡슐이 없던 본에 캡슐을 추가하면 물리적인 요소를 적용시킬 수 있는 것이 생성된다.
+- 레벨에서의 움직임, 물리적인 충돌, 상태현상에 영향을 끼친다.
+7. Animation Blueprints 
+- 충돌자를 활성화 해주면 물체 부딧히는 효과를 연출 가능.
+- 블렌더에서의 충돌 모디파이어와 동일한 기능.
+8. Metahuman 필수요소 Plugins.
+Metahuman
+9. 메타휴먼 생성 후 더블클릭하면 미싱 인에이블이라고 하는데 다 활성화 시켜준 후 리스타트 해야 한다.
+
+--- DATE/SOURCE: 25.07.28 월 - From Doomer to Bloomer.txt ---
+25.07.28 월 - From Doomer to Bloomer
+
+orientation : 방향... - 취미가 아닌 취업! 결과적으로는 [시네마틱 영상 제작]
+반드시 기록하자. 전문용어에 익숙해지는 것이 내가 편해지는 길이다........ 
+실습 보강이 있을 수도 있다
+
+잔디에 과제같은 것들을 올려야 한다.(제출)
+기본이 가장 중요하니까안 이것저것 다 할려고 하지 말고 습득해야 하는 것부터 차근차근 마스터해야 한다.
+결국 제작된 결과물의 완성도가 높아야 살아 남을 수 있다.
+오차를 최소화 해야 한다. 최대한 비슷한 이미지를 구현해내는 것이 중요
+
+파일 확장자 표시가 중요하다
+해당 객체들의 연결 점들이 중요하다.
+
+[퓨어레프, 꿀뷰, 반디집, 카카오톡 팟플레이어] - 유용한 어플
+[epic games] www.fab.com - limited-time free -- 2주마다 한 번씩 새로운 파일들을 업데이트 - 회원가입 하기
+
+사용한 커서들은 제자리에.
+보이지 않는 데이터들은 시각적이지 않을 뿐 반드시 쌓인다.(더미파일)
+버전 관리 : 제대로 저장해 둘 것 
+
+
+[단축키]
+
+. : 3D 커서 
+viewport - data - perspective 패널 클릭 - [3차원 화면에서 2차원 이미지를 구현 가능]
+면을 안으로 미어 넣는다 : inset
+bridge faces : 마주보는 두 면을 잊는다 - 연결하는 것
+베벨 : ctrl + B
+alt + 좌클릭(edge) : 원하는 루프 전부 선택 가능
+F : New faces to edges [선택된 선들에 따라서 면을 채우는 과정]
+ctrl + V, E, F : 필요한 점선면 작업 창 등장!
+shift + Z : 축 제한
+shift + s : 커서 다양한 모드
+knighf : 자르기
+cut through : 정면에서 보았을 때 뒷면까지 자르는 행위
+S + Z + 0 : 밑 선과 윗 선이 완벽한 0에 수렴하도록 붙는다.
+/ : 로컬 뷰
+modifire mirror : 앞뒤, 양옆, 위아래 같이 동작하는 장치
+토폴로지를 다시 : 리(re) 토폴로지
+다시 작업 과정을 되돌리는 일을 하는 것 보다는 걍 다시 빠르게 만들자(차근차근)
+inet faces - Boundary : 맞닿는 면과 하나가 되게 만드는 과정
+G x2 : 모양이 망가지지 않는 상황에서 모양새와 전체적인 크기를 조절 가능
+dissolve, RMB
+
+
+표기법 - 파스칼 표기법 : 네이밍을 띄어쓰지 않고 붙여서 작성. - (가독성을 높이기 위해 네이밍 맨 앞에 숫자를 추가)
+참고로서 사용 : 작업창 필터에서 (보기, 보지 않기, 마우스 커서 반응, 하지 않기) 선택 및 실행 가능 - [리스트릭션 토글스]
+매니폴더 이미지 : 구현 가능한
+
+--- DATE/SOURCE: 25.07.29 화.txt ---
+25.07.29 화
+
+Modifiy apply : edit mode에서 실재화를 적용 한다.
+subdivision surface : 각진 오브젝트를 둥글게 핀다.
+dueplicate( shift + d) : 복제
+seperate : P -  select (seperate selection) - 복사한 오브젝트를 독립적인 오브젝트로 거듭나게 도와준다.
+extrude를 하면 할 수록 faces가 데이터에 쌓인다.(부자연스러워진다.)
+
+ctrl + 1,2,3,4 : subdivision surface의 강도를 조절(오브텍트를 선택한 상황에서 실행 - edit mode 나온 상태)
+
+offset edge slide
+: even - factor( -1 증가)
+
+shade smooth : 동그란 오브젝트로
+
+source collection : Object - select - (shift D) - M + A - 작명 : 작업뷰에서 실수 시에 저장하는 용도
+
+Ctrl + Alt + Q : 화면 4분할
+Grid fill : 
+
+V : 점, 선 선택 후 기존의 점, 선과 떨어뜨리기 가능.
+
+
+texture haven  
+
+HSV
+
+File - Revert : 최종 저장 상태로 복귀
+
+Rendering : Camera, Object, Light(Environment)
+Ctrl + Alt + 0 : 카메라 안으로 들어간다.
+
+
+
+
+--- DATE/SOURCE: 25.07.30.txt ---
+25.07.30
+
+2주차 과제 - 티 테이블 위에 컵들을 올리거나 그들에게 어울릴만한 포크, 접시 같은 물체들을 만들어서 제출
+
+ [메모]
+정말 많이 봐야한다아....(작품 공부)
+제작하는 기능에 습득하는 것이 목적
+담요 들고 와라.
+비타민 챙겨 와라.
+
+형태를 만드는 과정 자체에 집중할 것 - 모델링에 신경 쓰자.
+
+
+
+limited-time free
+Fab.com
+
+
+ [알아두면 좋은 것들]
+1. subdivision 사용 전 조금 더 두껍게 오브젝트를 제작하자.
+2. bridge faces 혹은 bridge loops할 때 이어질 면들이 서로를 더 가까이 마주보고 있을 수록 유용하게 작업이 가능함
+(그리고 이어지는 면들의 합이 같아야 한다. 예를 들어 4/4, 2/2를 합치려고 할 때 가장 모양이 흐트러짐 없이 깔끔하게 모델링 된다.)
+
+3. 축 관리를 잘해야 한다. 내가 무엇을 선택하고 있는지 뒷방면까지 잘 선택하고 있는지 아닌지 수시로 확인해야 한다.
+4. 깔끔하게 모델링을 할 수 있도록 연습할 것
+5. 최종 프로젝트와 연관된 작업 방향을 잡고 제작 프로세스에 맞게 최종을 결정
+
+6. cube생성 - 단축키 M + center : 모든 vertex들을 3D 커서의 가운데에 위치하도록 한다
+(한마디로 입체 object를 vertex로 만드는 일 - 여기서 다양한 변환, extrude, 이동, grab 같은 다양한 기능을 사용할 수있다.)
+
+7. modifire - genarate - screw : edge를 360도 돌려서 입체로 만든다. - normals - Filp : 빨간 faces 삭제
+( overlay - face orientation : 빨간 faces 보여주기)
+( calculate order, fill : 잘 사용해서 붉은 faces를 표기하지 말 것, - 붉은 faces는 최종적으로 render가 되지 못한다는 것을 알려주는 신호다 - 공간이 비어있다는 뜻)
+
+8. 검은 faces 발현 : 문제가 발생한 상황(render가 안된다.) - 연산이 안 된 상황 (scew에서 merge 클릭하기)
+9. Edit mode - 단축키 M + A : 선택한 vertex들을 하나의 vertex로 합친다.
+10. objet mode에서만 apply가 가능하다. (modifire 관련 적용)
+11. screw 시에 발생할 수 있는 flipping 문제는 Object mode - 우클릭 - convert to - curve 한 후 기존의 screw modifire를 제거하고 새로 만들어서 해야 함
+12. curve가 되면 mesh 상태에서 벗어나기 때문에 vertex가 하나의 곡선 edge로 변형되어 점이 사라진다 - 당연하다.
+13. Light 중에서 메인 라이트가 가장 광량이 강해야 한다.
+14. Light를 설치하면서 사진을 찍는 것이라고 생각하면 편하다. - 완전 광고사진 촬영할 때랑 똑같다.
+15. 
+
+ [UV관련]
+
+1. UV는 간단하게 말해서 오브젝트 위에 포장지를 까는 행위이다.
+(UV marking은 반드시 라인이 이어져 있어야 한다.)
+2. clear seem을 해도 마킹만 사라지고 UV가 사라지지는 않는다.
+3. 적어도 1개 이상의 seem이 존재해야 UV가 가능하다.
+4. 연결된 UV 1개 : 1 island
+5. marking 된 seem들 끼리 반드시 연결되어 있어야 UV viewpot에서 (반 갈라짐)을 확인할 수 있다.
+
+ [단축키]
+
+show overlay - statics
+spacebar + . : 커서 기능 변경
+subdivision surface - optimal display
+symmetry : 대칭 작업을 할 때 유용한 기능(대칭되는 경우일 때만 이용 가능)
+solidify는 두께를 만드는 것
+UV 창 : 단축키 U - Unrap 기능 3가지(상단 3가지 선택 모드)
+mask seem : UV라인 마킹
+UV editor : UV창과 3D viewpot 창을 동시에 띄워서 같이 보면서 작업할 수 있도록 창을 정리해야 한다.
+Ctrl + I : 동작 반전
+UV sync selection : 선택한 면과 UV전체를 함께 보여준다
+Select linked : 단축키 L
+F4 : 파일 관련 패드
+Alt + (아무개) : 동작 초기화
+Ctrl + Shift + B : 선택 된 vertex, edge를 기준으로 bevel 을 바로 적용 가능
+
+
+UV 펼 때 (Unrap)
+- 안 보이는 곳에 절단면을 만들어야 한다.(흠을 숨기는 것)
+-  구조의 구분이 되는 이음새 
+
+
+ [Hide 3형제]
+1. 선택한 엘리먼츠 숨기기
+- H
+2. 선택한 엘리먼츠만 보기
+- Shift + H
+3. 숨김 모두 해제 revel hidden
+- Alt + H
+
+경직 작업 : 커서에 의해서 모양이나 위치가 변환되지 못하도록 고정하는 작업
+
+object propeerties, object data properties
+
+--- DATE/SOURCE: 25.07.31 목.txt ---
+25.07.31 목
+
+집 가서 shader editer mode 연습하기. - 이것저것 건드려보며 어떻게 변화하는지 명치은 무엇을 의미하는지 어떻게 texture에 적용 시키는지 확인하기.
+
+
+ [메모]
+1. UV에서 packing까지 완료하면 작업 준비가 되는 상태다.
+2. 그림을 그리는 청사진 : UV
+3. Shader editer mode에서 와이어로 base color를 연결해야 적용 가능
+4. Interner data : 내부 데이터, externer data : 외부 데이터 
+5. Texture Image Data 작업 시에 별도의 저장 필요 - Image editer에서 저장
+6. Pinterest 잘 보자아~
+7. surface와 enviroments color를 잘 활용하여 실제와 같은 색을 도출해낼 수 있음.
+8. Gradiante는 수직으로 적용하는 것이 유용하다. - 가장 깔끔한 이미지 획득 가능
+9. Mask : 원하는 고에만 칠
+10. 반사에는 주변 환경이 중요하다 - 주변 환경 설정이 중요하다 - 반사의 티가 나야한다.
+11. Node line의 가독성이 높아야 한다(매우 중요)
+12. Poly.haven에서 CCO가 가리키는 값(Author 칸 위치)은 저작권으로부터 자유롭다는 뜻이다.
+
+ [Shade editer mode를 이해하기 위한 정리]
+1. Shader editer mode에서 좌측에서 우측으로 node를 연결해서 최종적인 값을 연산해내는 과정이다
+2. 
+ [UV]
+1. UV - Average island scale : uv 사이즈 값을 일정한 값으로 도출해줌
+2. UV - Pack islands : 
+ {concave : 오목함수, 정교한 값 도출, 알뜰한 공간 사용 가능, 느린 정보 연산 
+  convex : 볼록함수, 빠른 연산, 알뜰한 공간 사용은 아님 
+  Bounding box : 빠르고 정확도 떨어짐, 수직 수평 사각형으로 연산}
+ { margin : islands간의 거리 조절 }
+ 
+ [단축키]
+
+
+ [팁]
+1. vertex bevel 적용 후 modifire에서 screw를 적용한 후, face 체크를 한 상태에서 fill 혹은 calculate 적용 했을 때 붉은 면 발생하는 상황 식별 시에 vertex를 옮겨서 문제 해결 가능하다.
+
+ [shader editer mode] 
+1. shader editer mode - Ctrl + shift + 좌클릭 : 결과를 바로 적용
+2. Ctrl + shift + 우클릭 유지 드래그 : Mix 옵션 적용
+3. Ctrl + T : Mapping, Texturing 모드 오픈
+4. Principled BSDP 선택 후 - Ctrl + Shift + T : 완전히 정리 된 상태에서 texture를 입히는 과정(정말 유용하다)
+5. Value : 정비율 설정 - Mapping에서 기능
+6. 
+
+--- DATE/SOURCE: 25.08.01 금.txt ---
+25.08.01 금
+
+Rendering
+모델링의 순서 : 형태 묘사 - 흐름에 집중 - 최적화에 집중
+
+[메모]
+1. Out Put 경로 설정 가능하다 - 렌더링 된 사진이 저장되는 파일 경로
+2. Render Image, Animation 둘의 네이밍을 지정한 상태로 Out put이 가능하다.
+3. 네이밍 시에 스타트와 넘버의 네이밍은 최전방으로 설정하는 것
+4. Transform - Affect only - Location : 물체를 이동시킬 때 위치, 높이를 활성화,비활성화를 할 수 있는 기능
+5. subdivision surface를 적용하기 전에 UV seem을 edge 상태로 설치하여야 하며 UV를 입히고자 하는 부분면들이 나누어지는 경계면에 seem을 설치하는 것이 바람직
+6. Object scale비율에서 1 : 1 을 선호하는 이유 : 
+7. Apply : modifire를 실재화 하는 - 적용시키는 창
+8. 웨더링 - 날씨와 세월에 의해서 마모된 사물을 / 사실적으로 묘사하는 능력을 키우는 것이 / 현실적인 오브젝트를 제작하는 / 고난이도 기술이다.
+9. 습관적으로 G Z 1 : 바닥의 면을 맞춘다
+10. 선택해야 하는 것을 확실히 정하고 알고 있어야 한다.
+11. Bevel 적용 시에 / 추후에 작업할 면을 생각해서 / 적당히 가시적으로 적용시켜야 한다.
+12. 전체적인 틀을 만들고 / 디테일을 추가하고 / 사실적으로 만들어가는 모든 과정이 / 나의 학습과 성장에 도움이 된다.
+13. 
+
+
+
+[팁]
+1. Shade editer mode를 실행해서 texture - brush, fill을 적용하고자 할 때
+ : 
+2. Merge를 서로 합치고자 할 때 : 다중선택을 한 후 join object 실행
+ - 따로 object를 만들어서 texturing 단계까지 모두 적용시킨 후 하나의 object 채널로 합칠 수 있다. 
+3. X + Dissolve 기능 : 선택한 점, 선, 면 만을 제거시킨다. - 기존의 형태가 무너지지는 않는 선에서 실행 가능
+4. Mirror object : 설정한 오브젝트를 기준으로 mirror 기능을 사용 가능하다. - 꼭 origin을 기준으로 삼을 필요는 없다.
+5. 
+
+[단축키]
+1. shift + tab : snap - 물체와 물체를 서로 붙이는 데 사용됨(현실처럼 묘사하기 위해)
+2. Ctrl + A : apply 적용 메뉴
+3. Ctrl + J : join object
+4. M : Noed의 기능을 활성화 / 비활성화
+5. 
+
+--- DATE/SOURCE: 25.08.04 월.txt ---
+25.08.04 월
+
+[오늘의 메모]
+1. 매주 월요일 오후(5교시)는 항상 과제 피드백
+2. 도면을 기반으로 물체 작업을 한다. - 정확한 수치를 토대로 작업 - 실재 구현을 위해서
+
+3. 3D는 매 순간 확인이 가장 중요하다. 언제나 자신이 올바른 방향으로 작업하고 있는지 체크해야 한다.
+ (Top, Right, Front view 항상 신경써서 작업)
+4. 언제나 Edit mode에서 작업을 해야 한다. - Object mode에서 임의로 값을 설정하면 나중에 다 꼬인다 - 처음부터 다시 해야 한다.
+
+5. 신입에게는 artwork 과 기본기가 탄탄한 것이 가장 중요하다 - 많은 것을 만들고자 하는 욕심은 누구에나 있지만 
+ (1차 발표 - 움직여도 되고 애니메이션도 되고 내가 할 수 있는 한에서 그동안 공부한 모든 것을 사용해서 제작 - 보통은 영상)
+6. 오류에 마주하는 것은 나쁜것이 아니라 내가 모르던 부분을 짚고 넘어가는 과정이다.
+7. 텍스쳐가 사실적이다 - 실감형
+8. 의도한 것이 아닌데 발생하는 문제는 당연히 해결해야 할 문제다.
+9. 의도가 표현되어야 한다.
+10. 구조가 장식이 되어야 한다. 장식이 주가 되면 안된다. - 언제나 주체가 돋보여야 한다.
+11. 레퍼런스 만이 봐야한다. - 구도, 라이트, 재질, 모델링 등등
+12. 간단하지만 보여줄 수 있는 임팩트는 집어넣고 한 방의 훅이 있어야 한다.
+13. 간단하다고 해서 힘이 약한 것이 아니라 선택과 집중을 통해서 강력하게 시선을 끌어야 한다.
+14. 지루하면 안된다.
+
+1. R N D : research and develope - 검색과 개발 - 레퍼런스를 통한 개발
+2. 일정 소요 시간들의 시각화가 좋다. - 보는 이에 맞춰서
+3. 
+
+
+[팁]
+1. 모든 Shader 작업만이 다는 아니다. - 사실적이고 리얼리즘 같은 표면을 묘사하려면 사진을 이용해 볼 수 있다.
+2. 
+
+[단축키]
+1. . : 커서 변경
+2. Crtl + a : Apply메뉴 창 오픈
+3. G + shift x,y,z : 해당 설정한 x,y,z 축을 제외하고 Grab 할 수 있다.
+4. J : connect vertex path - 유용한 기능이다.
+5. 
+
+
+[메모]
+1. transform orientaiton - edit mode에서 Local로 전환 후 Extrude 적용 시에 복사가 가능하다.
+2. 미러가 잘 되지 않을 때 : Mirror의 기준 축이 될 수 있는 오브젝트를 생성하여 맞출 수 있다.
+3. Bevel 메뉴에서 wildth 에서 균등 혹은 퍼센트로 값을 맞출 수 있다.
+4. 작업의 전체적인 간략한 설명 : 기획서 - 뭔가 학교에서 PPT발표 하는 것 같다.
+5. 
+
+--- DATE/SOURCE: 25.08.05 화.txt ---
+25.08.05 화
+
+과제 - 프로젝트 방향성과 관련된 나의 개인 작업을 만들어 오는 것이 이번 주 과제
+
+
+
+
+
+[메모]
+1. Bevel을 사용하고 나서 변형된 면을 제외한 다른 면들은 있던 그대로의 상태로 돌려놔야 한다. - 의도한 것이 아니라면 원본상태로 돌려놔야 한다.
+2. shift + N : normal로 다시 선택한 면들을 돌려(뒤집어)놓는다. - 이거 꼭 확인해라
+3. 모델링을 진행하면서 필요한 모든 tool을 익히고 연습하자. 하나의 tool에 익숙해지면 다른 것을 잊어먹는다.
+4. 관찰과 인식이 중요하다.!!!!! - 사진이랑 똑같다아
+5. 
+
+
+[팁]
+1. 처음 만들 때부터 잘 만드는 것이 중요.
+2. 모델링 싹 다 하고 마지막에 자세를 맞추는 것도 하나의 팁 - 어떻게 하면 편하게 작업을 할 수 있을까? 하는 고민이 필요하다.
+3. Bevel을 얇게 적용하면 서브디비젼 서페이스를 적용하였을 때 날카로운 형태를 구현할 수 있다.
+4. 예제와 완전히 똑같이
+5. 특수한 오브젝트를 만들어 갈 때 나이프를 유용하게 사용하자.
+6. 
+
+[단축키]
+1. 우클릭 + Set origin - origin to 3D cursor : 오브젝트가 3D 커서로 옮겨진다. - 이거 유용하게 쓸 수 있으니까 기억하자.
+2. Grab할 때, Crtl을 누른 상태에서 점, 선, 면에 완전히 붙일 수 있도록 사용하자.
+3. option - transform : object를 움직이는 각 축을 선택 가능
+4. Ctrl + A : 적용 - 커서 위에 있는 창이 적용
+5. Loop cut and slide + E 혹은 F : 상황에 따라 기울기 조절 가능
+6. shift + N : normal로 다시 선택한 면들을 돌려(뒤집어)놓는다.
+7. select - select loops - select loop inner- region : 선택한 지점으로부터 위 아래 사이에 있는 모든 edge를 선택
+8. Q : 퀵
+9. Window + Shift + S : 화면 캡쳐
+10. 
+
+
+
+--- DATE/SOURCE: 25.08.06 수.txt ---
+25.08.06 수
+
+3D Export : 사이트
+
+푸시 업 : 오늘은 안쉬고 34개 해보기
+바벨 컬 : 안쉬고 22개
+
+
+[메모]
+1. 오브젝트의 모든 변형은 반드시 Edit mode에서!
+2. 
+
+
+[팁]
+1. 나이프와 디졸브, delete를 잘 활용하자. 균등한 면은 만들어 주는 것이 중요 - 패턴도 신경 쓰자.
+2. 
+
+
+[단축키]
+1. UV : Follow active quads : uv에서 하나의 face를 직사각형으로 만든 후 전체에 적용 가능 
+(UV는 2D다. 기억해라 - uv face의 가장 아랫쪽 vertex를 (0,0)에 맞추고 scale을 2D cursor 상태에서 키운다.)
+
+2. Ctrl + J : 메쉬 하나의 오브젝트로 합치기
+3. Ctrl + P : 몇 개의 오브젝트를 하나의 오브젝트와 합쳐서 함께 구동 할 수 있게 만들 수 있다.
+4. I : 애니메이션 효과
+5. 
+
+
+
+--- DATE/SOURCE: 25.08.07 목.txt ---
+25.08.07 목
+
++++ 톱을 노려라! 시청 +++
+
+
+
+
+[메모]
+1. scew 적용 시에 가운데 vertex가 뚫기는 상황이 발생 - 이때 screw에서 merge를 활성화.
+(사실 이러한 상황은 전혀 문제없이 작동한 것.)
+
+2. 정리가 중요하다. - 네이밍, 파일 정리 etc...
+3. modifire - generate - Array : 선택된 오브젝트의 형태를 복제. - 이것을 응용해서 배치, 회전이 가능
+(오브젝트 작업 중 실수나 회복을 해야 할 상황이 생겼을 시에 활용 가능)
+(Array 적용 시에 추가적인 오류가 발견되면 vertex, edge를 생성하여 형태를 정리해 줄 수 있다.)
+
+4. 작업은 그림을 그리는 것처럼. - 큰 형태를 잡고 라인을 잡고 세세함을 더해가며 상세하게 제작한다.
+5. 
+
+
+[팁]
+1. 
+
+
+[단축키]
+1. 
+
+
+
+
+--- DATE/SOURCE: 25.08.08 금.txt ---
+25.08.08 금
+
+
+과제 : 저번주 과제와 어울릴만한 공간을 구성하기.
+
+
+[메모]
+1. UV - Pin, Unpin
+2. 반사와 투과는 주변 환경이 상당히 중요하다.! - 여러번 강조해도 부족함이 없다.
+3. 천으로 무언가를 제작
+4. 대상을 만드려면... - 관찰, 모사, 제작 - 필수!
+5. 
+
+
+[팁]
+1. Mesh로도 용액효과를 줄 수 있다. - mesh를 복사하고 3D 물체를 액체처럼 만드는 효과를 적용한다.
+2. 안에 있는 메쉬가 겉면의 메쉬와 거의 같은 수준으로 맞닿아 있게 설정하면 우물우물한 지글 면이 사라진다. - 착시효과
+3. compositer를 실행하려면 우선 render가 완료된 상태여야 한다.
+(이 활동은 렌더가 완료된 이미지의 후보정을 하는 역할 - render를 하기 전 완벽하게 화이트밸런스가 적절한 상태에서 render
+(어느정도 정확한 수치에서 후보정 작업을 진행 - 컴포시터[후보정 - 포토샵]
+
+4. 애니메이션 키 프레임 : 처음과 마지막에 프레임을 설정하고 그 사이에 동작 구분을 주는 것이 용이하다.
+- 움직이는 궤적을 잡은 후 - 자연스럽게 이동할 수 있도록 수정 - 
+5. 반드시 시뮬레이션 애니메이션은 최초 프레임에서 구동해야 한다.
+6. 
+
+[단축키]
+1. Ctrl + C : 일부 데이터 저장
+2. Alt + 좌클릭 : 노드 와이어가 끊기지 않는 상태에서 해당 노드를 삭제
+3. 
+
+
+
+
+--- DATE/SOURCE: 25.08.11 월.txt ---
+25.08.11 월
+
+[메모]
+
+1. mesh를 curve로 바꿀 수 있다.
+2. 다중 선택 오브젝트 같은 프로퍼틱스 변경 적용 : alt 키 누른채로 적용
+3. Cache : 시뮬레이션을 제한할 수 있음.
+4. 모든 제작과정은 큰 원형에서 잘라나가면서 작업하는 것이다. - 정리가 쉽도록
+5. 충돌 (피직스) : 물체와 물체가 서로 출동하는 매체로서 인식
+6. 물체의 테두리를 표현하고 싶을 때 : 테두리 edge를 잡고 mesh - curve로 전환 후 두께를 추가하여 생성 가능
+7. 시뮬레이션은 많이 걸어볼 수록 더 자연스러운 연출 가능 - 숙련도가 중요하다.
+
+8. 하나의 물체에만 라이트를 집중시킬 수 있다. - 라이트 오브젝트 프로퍼틱스 - 쉐이딩 - 라이트 링킹- 메뉴창에 오브젝트 추가(드래그)
+9. 그림자 효과도 넣은 수 있다. - 블렌더는 참 무궁무진한 것 같다.
+10. Cloth - 피직스 모디파이어 : 커튼, 쇼파 같은 부드러운 천 재질을 구현가능. - 쉐이더와 마찬가지로 여러번 적용해보면서 숙련도를 높일 것
+11. 
+
+
+[팁]
+
+프로젝트 주제 정하기. [반드시] -명확하게, 내가 무슨 이야기를 하려고 하는가, 
+정말 많이 레퍼런스를 많이 찾아봐야 한다. - 각각의 레퍼런스들 사이에서 구현하고자 하는 것들을 정확하게 정리
+이미 업계에서 성공한 레퍼런스를 모사함으로서 실력을 키우고 성공한 오브젝트의 차별점을 학습한다.
+이미지, 영상 - 매우 명확하게 정해야 한다. - 흔들리지 않고 작업하기 위함 
+
+1. 서로의 시야를 넓히는 건 좋다. 다만 너무 휩쓸리지 말고 자신만의 차별점을 찾아야 한다.
+2. 
+
+
+[나의 프로젝트에 관한 피드백]
+음악을 잘 맞춰도.. 
+애니메이션의 볼륨을 잘 조절해야 한다. 
+연주하는 모습을 보여준다기 보다는 연주를 하고 있다는 모션들을 보여주는 정도로. - 묘사보다는 전략적으로 행동적인 접근을 해야 한다.
+완성된 텍스쳐를 덧된 상태에서 조금 더 추가적인 쉐이더를 적용시켜서 작업을 더 풍부하게 할 수 있도록... [더 키울 수 있도록]
+이미지랑 영상 모으기 - 레퍼런스, 사진을 나열 혹은 ai 사용, 프리비쥬얼 만들기.
+
+더욱 추가적인 레퍼런스...
+
+
+[단축키]
+
+1. Alt + e : extrude 메뉴 창 오픈
+
+
+[단어]
+
+friction : 마찰
+Rigid body (rigid) : 뻣뻣한
+
+
+
+--- DATE/SOURCE: 25.08.12 화.txt ---
+25.08.12 화
+
+
+텍스쳐 사이트
+1. CG book case 
+2. Free PBR materials 
+3. ambientsCG 
+4. Blender.Kit
+5. Texture Ninja 
+6. PBR PX
+7. 3D assets.one
+
+
+[메모]
+1. 오브젝트 모드엣 원하는 축의 길이 크기를 제한하여 설정가능(제한, 잠금기능)
+
+[-커튼 만들 때- Cloth를 사용할 때]
+
+1. cloth - self collisions : 천 재질의 물체들이 서로를 투과하지 않고 작동한다.
+(이 수치를 조절하여 재질끼리 닿지 않을 거리를 조절할 수 있다.)
+2. physics 모디파이어를 다중으로 적용시킬 수 있다.
+3. 
+
+[팁]
+1. field의 드라이브 값을 조정하여 - 활성화하여 움직임 가능
+2. displacement node mapping에서 움직임을 timeline과 연계하여 구현하는 것이 가능하다.
+3. 
+
+
+[단어]
+Glare : 환한
+Ambient : 주변위, 잔잔한
+Diffuse : 난반사
+Principle : 기본, 원칙 - 기초, 기본
+Surbsurface : 표면의
+Specular : 반사면(거울의)
+Sheen : 윤기, 광택
+
+
+[단축키]
+1. Alt + S : 슈링크 앤 팩트 - 두께를 조절하기에 용이한 기능
+2. [스컬프트 모드] shift : 평탄화
+                       ctrl : 반대로 움직임
+                       좌클릭 : 각 기능의 활성화
+3. 
+
+
+
+
+
+
+
+
+
+--- DATE/SOURCE: 25.08.13 수.txt ---
+25.08.13 수
+
+
+{선명할정도로 프로젝트를 구상해오는 것(주말동안의 할 일)}
+1. 프로젝트 주제
+2. 레퍼런스 이미지, 영상
+- 문서 양식에 맞게 작성
+
+
+[메모]
+- compositer mode - 
+1. file output : 렌더된 파일의 경로와 진행상황, 결과를 깜끔하게 표기 및 저장 가능
+2. 
+
+[팁]
+
+
+
+
+[단축키]
+
+V : 분리
+Y : 또다른 분리
+Ctrl Shift R : 이중 베벨 - even 체크하기
+
+set origin to 3D cursor
+indivisual origins : 오브젝트의 중점을 기준으로 변형
+
+snap target for indivisual elements : 선택한 면에 면을 맞춘다 - snap 기능 -
+
+Bridge edge loops : Alt E, Ctrl E
+Ctrl J : 오브젝트 2개를 하나로 합친다 - 단, 부모형제 효과처럼 하나의 오브젝트 안에 들어가 있지는 않다.
+Ctrl Alt 좌클릭 (edge) : 링 셀렉트 - 반지모양의 edge를 선택
+
+
+
+
+
+--- DATE/SOURCE: 25.08.14 목.txt ---
+25.08.14 목
+
+
+10/24 ~ 31일 아마 1차 발표(10/31)
+
+[메모]
+1. screw를 통해서 origins의 활성화를 통해서 bridge로만 이루어진 원을 두께를 가진 원으로 변환가능
+2. 카메라의 far, nier clipping 기능의 수치를 조절해서 카메라 안에서 얼마만큼의 시야정보를 제공할지 설정 가능
+3. (패널에서 적용)Instance : 두 개의 오브젝트안의 내용물과 진행도가 공유된다. - Alt D 를 사용해서 instance 복제가 가능하다.
+{shift D 는 적용 안됨. 매쉬 오브젝트 안의 적용중인 매쉬의 성질을 바꾸는 혹은 함께 움직이도록 연결하는}
+
+4. Film-grab.com
+
+
+
+[팁]
+1. 문서 작성 ppt, 피그마 - 발표가 가능한 문서로 작성할 것
+2. EX) 저는~를 오마주해서 특정한 ~를 만드는 것을 목적으로 했습니다...
+3. 특정한 키워드가 반드시 필요하다.
+4. 포커싱 될 수 있도록 집중할만한 요소가 중요하다. - 실루엣적인 부분을 최대한 활용해보는 것이 작업에 용이하다.
+5. 
+
+
+
+[단축키]
+1. options - origins affect only - on, off : Ctrl .
+2. shift H : 선택 이외의 오브젝트 숨김
+   Alt H : 숨김 전부 해제
+   H : 선택 대상 숨김
+3. Alt E : 안쪽으로 드래그 시 두께가 바로 만들어지는 편리한 마법
+4. Ctrl A
+5. simple deform : 
+
+
+--- DATE/SOURCE: 25.08.18 월.txt ---
+25.08.18 월
+
+7/25 시작한 블렌더 9/12까지 블렌더 수업
+프로젝트, 언리얼 - 4주.
+10/31 - 1차 프로젝트 발표
+
+ 무료 3D 사이트
+- fists and .45s!
+- 터보스퀴드, 프리 3D, 플렉 3D, Archive 3D, 3D 웨어하우스, 3D 스카이
+
+
+
+
+[메모]
+[shader node] - 1. (seperate x,y,z) , Math, 
+                      2. Shift P : Join New Frame 
+                      3. 값 초기화 : Backspace - Enter
+                      4. Bump node는 추가적으로 적용이 가능하다. (쌓아올리기)
+                      5. Color Ramp로 여러가지 색을 섞을 수 있다. - Mix node 또한 사용 가능하다.
+                      6. 
+
+
+[팁]
+
+
+
+
+[단축키]
+1. invert node : 뒤집기
+2. cTRL l : 링크 메테리얼
+
+
+--- DATE/SOURCE: 25.08.19 화.txt ---
+25.08.19 화
+
+[메모]
+1. texture paint mode 사용법 잊지 말자아...
+2. 
+
+
+
+[팁]
+[Compositer node] 
+1. Bokeh image : 직접 보케가 될 이미지의 모양을 수정할 수 있다.
+2. Bokeh input : 외부에서 보케가 될 이미지를 가져온다.
+3. glare node와 함께 응용이 가능하다. - 빛 번짐(Glare)이 발생해야만 Bokeh가 발생 가능
+4. 
+
+
+
+[단축키]
+
+
+
+
+[단어]
+1. fresnel : 주파수
+2. glare : 환한 빛, 빛 번짐
+3. 
+
+--- DATE/SOURCE: 25.08.20 수.txt ---
+25.08.20 수
+
+
+[메모]
+1. blenderkit 설치 - material 설치(블렌더킷 안에 별도의 저장공간에 저장됨)
+2. 도면(스토리보드)이 명확해야 작업에 용이해진다. - 되도록이면 진행하는 사오항을 변경하지 말 것.
+3. 
+
+
+[팁]
+1. 모디파이어를 적용하기 전 각 버텍스와 엣지의 간격이 적절해야 가장 이상적인 모습으로 적용된다.
+2. 항상 Source 창을 만들어서 오브젝트 상황을 저장해라.
+3. 
+
+
+[단축키]
+1. Ctl A : visual geometry to mesh, object : 선택된 오브젝트의 메쉬를 전부 apply, 오브젝트로 따로 남겨두고 적용된 하나를 복제.
+2. M : 선택된 오브젝트 컬렉션 으로 보내기 혹은 선택
+3. Shift T : 선택한 라이트들의 각도를 마우스의 위치에 맞게 조절 가능
+
+
+[단어]
+1. ashtray : 재떨이
+2. 
+
+--- DATE/SOURCE: 25.08.21 목.txt ---
+25.08.21 목
+
+
+[메모]
+1. 어도비 애프터 이펙트
+2. 
+
+
+[팁]
+1. 왠만한 재질은 제작, 필요에 의해서 디테일한 재질은 사진을 불러오기
+2. GoBo Light
+3. 
+
+
+[단축키]
+
+
+
+[단어]
+
+--- DATE/SOURCE: 25.08.22 금.txt ---
+25.08.22 금
+
+1. 주말과제는 나의 프로젝트에 맞게 진행하기.
+2. 블렌더라는 어플의 숙련도는 무족건 늘리기이
+3. 
+
+공간 다채롭게 구성, 캐릭터 제작, 레퍼런스 및 스토리보드 제작
+
+- 신발 다시 만들어보기
+
+[메모]
+1. 
+
+[팁]
+
+
+[단축키]
+1. Alt Shift S : 사각형 edge를 다각형으로 변환 - 마우스 커서로 조절
+2. Ctrl T(틸트) : Curve object에서 mesh화 해주고 depth를 준 상태에서 라인을 돌릴 수 있다아.
+
+[단어]
+
+--- DATE/SOURCE: 25.08.27 수.txt ---
+25.08.27 수
+
+얼굴 제작
+- 미러 사용, 
+
+
+[메모]
+1. Add - Curve - Empty hair
+2. sculpt mode - 직접 머리카락 심기 가능 ( 1번이 적용되었을 시에 가능) - uv mapping 할 것.
+3. 
+
+
+[팁]
+1. 
+
+
+[단측키]
+1. select - of side active : 활성화된 버텍스를 전부 선택
+2. Ctrl Alt Q : 쿼드 뷰 오픈 - 껐다 켰다.
+3. 
+
+[단어]
+1. 
+
+
+--- DATE/SOURCE: 25.08.28 목.txt ---
+25.08.28 목
+
+예술 졸작 - 커피 사갈 것, 작업 할 것, 공부한 내용 조금 정리할 것
+꼭 고용24 문의하기
+
+
+[메모]
+1. 보통 머리카락을 심을 때는 정수리 기준으로 4등분을 하여 작업한다.
+2. 블렌더의 네이밍 규칙(Naming Rules) : 영어로 작성, 첫 스펠링은 대문자, 
+EX) : Nothing : handLeft - handRight 
+       UnderScore : hand_L - hand_R
+       Period : hand.l - hand.r
+       Dash : hand-l  -  hand-r
+       Space : hand LEFT - hand RIGHT
+
+[팁]
+1. Shader node - Principled hair BSDF, Convrse Tips
+2. ADD - Amature
+3. 관절은 만들 때부터 어느정도 굽음이 존재해야 한다. - 나의 팔과 다리도 그렇다
+4. 
+
+3. TAB - Pose mode : 형태와 각을 맞추고 애니메이션을 위한 자세를 취하려고 할 때 사용
+(Amature가 뼈가 되어야 한다. - Parent(Ctrl T - Automatic weights)를 적용한 후 가능, Amature가 Parents가 되도록 커서 잡을 것.
+
+4. Edit Mode에서는 Bone을 사용해서 최초의 자세를 잡을 때 사용한다.
+(그 다음에 다양한 자세를 취하려고 할 때, Pose Mode를 사용)
+
+5. Amature - Data Properties - Viewport Display - In Front : Mesh 위에 보이게하는 작용, 그림은 렌더와 같이 가장 아랫부분에 쌓여있는 메쉬부터 렌더한다. 
+(가장 위에 쌓여있는 메쉬가 가장 나중에 렌더링 된다.)
+6. 0 - 1 사이에 발생하는 모든 점, 선, 면들은 작용할 수 있다.
+7. Normalize : 0~1 사이의 값을 토대로 면에 적용된 segment의 위치를 일반화 시킨다.
+8. Vertex Weight :  0 - 1 사이에 발생하는 모든 점, 선, 면들에 대해서 수치 값을 조절하여 움직임에 대한 명령값을 조절할 수 있다.
+(Amature)
+9. Amature - symmter : mirror 효과처럼 반대방향에도 적용 가능 - 관절 제작에 용이
+
+(Modifire)
+1. Decimate : 오브젝트의 버텍스 수치를 조절하면서 형태는 유지. - 간편하게 조절 가능
+2. Inverse kinematic : Pose Mode - LowerArm_L - 
+
+
+
+[단축키]
+1. Amature - Alt F : 아마추어의 머리와 뿌리 부분의 방향을 뒤집는다.
+2. Pose Mode - Alt R (Clear Roll) -  (모든 Bone 선택 후 실행) : Edit Mode의 상태로 관절을 되돌린다.
+3. Alt G : 오브젝트를 World Origin으로 이동시킴 - Object Mode에서 가능
+4. Workspace - Shift 좌클릭 : 모든 모디파이어 전부 보기
+5. O : Rote 비율을 맞추면서 조절할 수 있다!!! 기억해라아
+6. Ctrl P : Parents 기능 활성화
+7. Alt 좌클릭 : 다중의 체크포인트 활성화 가능 - Alt 누른 후 선택하는 것과 같은 맥락이다.
+8. Alt G : 그랩 초기화
+9.
+
+
+
+[단어]
+1. Interpolate : 덧붙이다
+2. Trim : 다듬다, 손질하다.
+3. Rigging : 조작하다.
+4. Decimate : 간소화
+5. Symmetry : 규칙, 대칭
+6. 
+
+
+
+--- DATE/SOURCE: 25.09.01 월.txt ---
+25.09.01 월
+
+1. Save의 생활화
+2. 리얼리티스캔(언리얼 엔진)
+- 문서를 도식화하고 정리해서 체계적인 계획을 세우고 차근차근 진행할 것. 
+3. 영상을 많이 봐라 - 좋은 영화, 명작
+4. 
+
+[메모]
+1. Bake : image twxture를 object에 입히는 과정.
+[Baked 보강] -Cycles일 때 가능-
+ : 01_Cube Mesh Object - R(Material) - RGB_Baked Image Texture Node - 현재상황을 Bake 하겠다.
+
+1. 난반사와 금속성의 관계에 따라 금속성이 추가되었을 때, 잘 안될 수도 있다.(Baked)
+2. 겹쳐진 면들은 베이크할 때 주의해야 한다. - 잘 되지 않는 경우가 많다.
+3. 수직으로 진행중인 Normal map은 동작이 안된다.
+4. 
+
+[팁]
+
+
+
+[단축키]
+
+
+
+[단어]
+1. Baked : 가져다 붙이다.
+2. 
+
+
+
+--- DATE/SOURCE: 25.09.02 화.txt ---
+25.09.02 화
+
+
+
+[메모]
+1. UV Normal map 열화작용 피는 작업
+2. 카메라 무빙에 대한 숙달 필요. - 시네마틱 카메라 무빙을 숙지하고 명칭과 어디에서 많이 사용되는지에 대해서 공부.
+3. 구성한 장면을 많이 보여주려고(필요한 부분만)노력하는 것이 수월함.
+4. 훌륭한 장면을 많이 봐라. - 레퍼런스, 영화, 명작 감상
+5. 
+
+[팁]
+1. 카메라나 라이트를 이동시키거나 회전할 필요가 있다면 Empty에서 Mesh 생성 후 축으로서 기능하게 만들면 편하게 조절 가능하다.
+(Ctrl P 를 활용하여 사용가능 - 반드시 Empty가 부모 오브젝트가 되도록)
+2. 
+
+[단축키]
+1. UV 뒤집기 : UV 선택 - S - (X, Y) -  -1 : 상하좌우를 따라서 뒤집을 수 있다.
+2. Ctrl Shift Num + : 다음 선택영역을 예상하여 선택(규착에 따라)
+3. 
+
+[단어]
+1. emit
+2. 
+
+--- DATE/SOURCE: 25.09.03 수.txt ---
+25.09.03 수
+
+
+
+[메모]
+1. 베벨에 다수의 기능이 있으니 창을 확인해서 적재적소에 맞게 사용하자.
+2. 오브젝트모드 - 트랜스폼 창 - 로테이션 창- 클릭 후 shift 3(드라이브 걸기) - radians(frame) 입력 - (얼마나 걸지 설정 가능)
+ - 1. 반드시 페어런트가 되어 있어야 한다.
+3. Latice 모디파이어, Latice 오브젝트 추가 - 특정 부분에 오브젝트를 붙여야 하는 상황에서 깔끔하고 좍 달라붙게 설정 가능
+4. 
+
+[팁]
+1. 
+
+
+[단축키]
+1. Ring selection : Ctrl Alt 좌클릭
+2. 
+
+[단어]
+1.
+
+
+--- DATE/SOURCE: 25.09.05 금.txt ---
+25.09.05 금
+
+
+10/말 - 1차 프로젝트 발표날
+항상 여유있게 준비하고 미리 대비하라.
+
+좋은 것을 많이 보여줄 수 있는 방향으로... / 기교 보다는 수행능력을 어필하는 / 어설픈 영상보다는 잘 만든 사진 하나.
+
+
+[메모]
+1. 액티브로 선택된 오브젝트의 매테리얼을 따라간다 Ctrl J
+2. 
+
+[팁]
+1. UV 창에서 P는 적용해야 Pin이 적용 된다.
+2. 
+
+[단축키]
+1. U E, U A : 마크 심, 클리어 심
+2. Ctrl L : 
+3. Shift R : 행동복제
+4. Ctrl , : Edit의 preference 창 오픈
+5. 
+
+[단어]
+- Shader node -
+1. Fresnel : 내적연산, 
+
+--- DATE/SOURCE: 블렌더_0905_메모.pptx_extracted.txt ---
+--- Origin: 블렌더_0905_메모.pptx ---
+0905 블렌더
+92017724 안제현. 아직 학생이다. 공부해라.
+Auto merge, Live Unwrap 기능
+Auto merge
+: 자동적으로 떼어질 것같은 부위를 접합시키는 기능
+
+Live Unwrap
+: Mark seam하는 즉시 바로 적용된다.
+요철재질 4형제(Fresnel, Ambient, Pointless, 
+Fresnel Material.: 두 개의 재질을 합쳐서 규칙적으로 내적 반사를 적용시킨다.
+Ambient Oculusion: 한장의 채널들을 각각 적용시키는 방법
+Pointless : 내부산란효과를 적용하여 subsurface와는 다르게 적용하고자 하는 곳을 부분적으로 산란하는 것이 가능하다.
+BevelNormalDotProduct: 내부 산란의 적용도, 분포도를 수치적으로 조절 - 앰비언트 오큘루젼과는 다른 방식이다
+팁
+위치 다시 지정해주고 적용하면 원래 적용했던 드라이브가 사라지지 않고했던 그대로 적용된다.
+
+--- DATE/SOURCE: 블렌더_개인공부.pdf_extracted.txt ---
+--- Origin: 블렌더_개인공부.pdf ---
+블렌더
+
+깔끔한 면 Extrude 가능!
+cm, mm 전환
+Edge Crease - Export : 섭디 적용해도 문제없이 가동됨
+
+
+======================
+TOPIC: 섭페_공부자료
+======================
+
+--- DATE/SOURCE: 1222.pptx_extracted.txt ---
+--- Origin: 1222.pptx ---
+1222
+어도비 서브스턴스 페인터(특강)
+Normal Map에서 OpenGL 과 DirectX의 차이
+
+- RGB 중에서 G 값이 반전인 상태.
+- B 값의 조절은 하지 말자.
+반전 아이콘 잘 사용하기.
+UV Projection : UV에 텍스쳐를 얹겠다.
+Tri-planar Projection : 3D 공간 안에서 적용된다. 사람피부, Landscape에 사용
+Padding : 텍스쳐 베이킹의 컬러의 연산이 바뀐다. 
+
+배경 모델러는 UV 한 장에 정리 잘하는 능력을 기르자.
+UV는 가장 중요한 부위부터 사이즈를 조절하여 한 장에 정리하여야 한다.(가장 눈에 잘 띄는 부위부터 사이즈를 조절해야 한다.)
+포트폴리오에선 얼마나 High Quality로 만들 줄 아느냐...
+
+Modelling, Texturing Maximum Work는 사실상 얼마나 사실적으로 더럽게 만들 수 있느냐...
+
+- 시기와 위치 의도, 가장 마모된 부위의 이유를 사실적으로 분석하기 위해서는 관찰하는 공부를 꾸준히 해야한다. 시간의 흐름, 자주 이용되는 부위의 마모된 표현, 의도와 사람과 자연의 간섭을 생각하며 작업하기.
+녹스는 거
+
+======================
+TOPIC: 언리얼엔진_공부자료
+======================
+
+--- DATE/SOURCE: 0128_수업내용.pptx_extracted.txt ---
+--- Origin: 0128_수업내용.pptx ---
+0128
+Unreal
+
+--- DATE/SOURCE: 0908.pptx_extracted.txt ---
+--- Origin: 0908.pptx ---
+0908
+안제현
+깔끔하게 예쁘게 렌더가 잘 걸린 상태를 지향하며...
+
+[Cinematic..]
+1. 화면비율 / Aspect ratio - 2.39 : 1
+2. Lens Simulation
+(Color Grading, vigneting - Bloom, Glare, Chromatic Aberation, Tone Mapping)
+
+3.Film Look Simulation
+(Focal Length, Aperture / Bokeh, FilmBack/Sensor Size, Depth Of Field, Lens Distortion, Lens Flare, 
+[Unreal 5]
+1. Lumen : Realtime Dynamic 환경에 최적화 된 Global Illumination / Reflection System
+- 거대한 World Lighting 은 성능 저하가 있을 수 있다.
+- 작은 그림자, 미세한 반사(고주파) - 디테일한 표현에 한계가 있다.
+- PC / Console 전용 = 모바일 미지원
+- 기존 Render PipeLine의 Light Bake 불필요
+
+2. Nanite
+- Virtualized Geometry System
+- High Polygon Mesh를 실시간 / 효율적으로 Rendering
+- LOD(level Of Detail) 불필요
+- 영화수준의 Sculpt / Photo Scan Data 를 실시간 처리
+3. Mesh 
+- Static Mesh : 고정된 Mesh(변형되지 않은) - 가장 기본적인 Mesh
+- Skeletal Mesh : Rigging (Amature) Bone / Animation이 되는 Mesh
+- ISM (Instanced Static Mesh) : 동일한 Mesh 반복
+
+Landscape Program
+: Gaea
+[용어 정리]
+1. Project : UE 작업의 최상위 단위
+2. BluePrint : Visual Scripting
+3. Object : Unreal Class의 기본 단위 / World에 배치되지 않고 메모리 상에 존재함.
+4. Unreal Class - Object의 설계도 - [C++(Cpp)], BP(BluePrint)
+5. Actor : World에 배치 가능한 Actor - Transform Componenet를 가진다.
+[Componenent] : 장치 - Actor에 기능을 추가하는 요소 EX) Mesh, Camera, Light
+
+6. Level - Map, Actor들이 배치되는 공간 / World - Level들의 묶음(여러 Level을 포함)
+7. Compile : 작업한 내용을 실행 가능한 상태로 변환하는 과정 - C++, BluePrint를 기계화로 변환하는 과정. 
+8. Casting(형변환) : 데이터 타입을 변환한다. - 자료들이 호환가능할 때 변환 가능
+
+[Navigating]
+LMB
+LMB + Drag : 전후 이동 / 좌우 회전
+LMB / RMB + WASDQE : 카메라 이동 / Flying Mode
+LMB / RMB + Mouse Wheel : 이동 속도 조절
+MMB + Drag : Panning
+RMB : 카메라 Rotation
+
+[보조키 조합]
+Alt + LMB Drag : 선택 Actor 중심 Orbit
+Alt + MMB Drag : Camera Pan
+Alt + RMB Drag : 선택 Actor 중심 Zoom In, Out
+Select Actor + Gizmo +Shift + LMB Drag : 선택 Actor와 함께 이동
+Ctrl + MMB Drag
+Toggle World / Coordinate System : Ctrl + `
+
+Focusing / View
+F : Focus
+OutLiner Actor Dbi Click : Focus
+Z / C : Temporal Focal Length
+G : Overlay view / not
+Ctrl + D : Copy
+
+[팁]
+1. 블렌더와는 다른 방향 축을 사용한다. 
+2. Object가 Z축으로 올려진 상태에서 선택 후 END 키 입력 : 바로 밑에 Object로 붙여짐.
+1. 객체에 대한 깁중.
+2. 
+
+--- DATE/SOURCE: 0909 언리얼.pptx_extracted.txt ---
+--- Origin: 0909 언리얼.pptx ---
+0909
+안제현 언리얼
+1. 정리 필수, 네이밍 필수
+[단축키]
+Alt [ , ] : Gizmo Scale Up, Down
+Alt Gizmo 클릭 드래그 : 똑같은 오브젝트 복사
+Alt P : Play
+Ctrl D : 원하는 오브젝트 전부 선택 후 복사
+Ctrl Y : Redo(다시하다.)
+
+
+[팁]
+- 저장은 무조건 All을 하는 것으로…(Ctrl Shift s)
+- Set Physics, 
+- Play 누른 후 F8 클릭하면 : 플레이 모드 상태에서 오브젝트의 상태를 변경 가능.
+- Content Browser / Outliner : 최대 4개까지 동시에 보면서 작업 가능.
+- Shift 좌클릭하면 폴더 안에 전부 선택하는 것은 블렌더와 동일
+- 반드시 Material 재질을 설정한 후 Apply 해라!
+- MM(Master Material) : 모든 방면에 적용되는 거대한 매테리얼을 제작하는 것.
+(Env. Light Mixer)
+1. Directional Light : 태양같은 방향성이있는 광원
+2. Exponential Height Fog : 안개개
+3. Sky Atmosphere : 대기 산란 효과
+4. Sky Light : Ambient Light(전형적인 넓은 범위의 간접광) - Sky를 캡쳐해서 Scene에 적용, Lumen Reflection / GI Quality
+5. Volumetric Cloud : 볼륨감 있는 구름 동적 생성
+(필수 요소) 
+A. Config : Game 기본 Project Setting / Engine 동작 제어 Setting들(Folder)
+B. Content : Engine / Game에 대한 Contents, Assets Package, Map등 포함
+C. Uproject : Unreal Engine Project File(File)
+(다른 폴더는 빌드 시에 재생성)
+
+- Static Mesh, Skinned Mesh, Skeletal Mesh
+
+- EV : Exposure Value
+EV100 : IOS를 100으로 고정한 상태 
+Aperture(조리개)
+Shutter Speed
+[단어]
+1. Opacue : 불투명
+어떤 파일을 보여주고 작업할 것인지 브라우저에서 선택이 가능.
+(필수 요소)
+
+- 이 3가지 폴더가 중요하다. 월드를 구성하는 핵심적인 정보가 들어있는 파일.
+다수의 오브젝트를 넣어 줄 폴더 생성 가능
+
+File - New - Window - Env. Light Mixer - 5개 전부 클릭 : 저장이 가능한 기본적인 환경구성 완료
+
+--- DATE/SOURCE: 0910.pptx_extracted.txt ---
+--- Origin: 0910.pptx ---
+0910
+언리얼 안제현
+[메모]
+캡쳐 방법 
+1. Windows - 캡처 도구
+2. OBS
+3. Screen to Gif
+
+
+
+
+
+해결법 : 프로젝트가 안 열린다면 새 프로젝트를 오픈해서 거기서 다시 오픈
+
+[단축키]
+[단어]
+수정해야 함(발광이 심할 시)
+
+--- DATE/SOURCE: 0911.pptx_extracted.txt ---
+--- Origin: 0911.pptx ---
+0911
+언리얼얼
+Light, Mobility, Static, Stationary, @Movable
+[조명 강도 단위 정리]
+칸델라(Cd) : 광도 = 특정 방향으로 방출되는 빛 강도 = 손전등
+루멘(Lm) : 광속 = 광원이 방출하는 빛의 전체 양 = LED 같은 (전구의 밝기)
+럭스(Lx) : 조도 = 단위 면적의 도달하는 빛의 양(1 Lx = 1제곱미터에 도달하는 빛의 양 = 특정 공간의 조도가 몇 ~ Lx다)
+니트(Nit) : 휘도 = 표면/화면에 보이는 밝기 = 모니터
+데칼(Decal) - Material Domain : Deferred
+Decal - Blend Mode : Translucent
+
+[Post Process Volume(PPV)]
+Bloom 
+Exposure - Manual, Compensation
+Chromatic Aberration, Dirk Mask, Lens Flare, Depth of Field
+Settings : Infinite Extent(Unbound)
+
+[Color Grading]
+Temperature, Global, Shadow, Midtones, Highlights, Miscellaneous
+
+[God`s Ray] = Volume Light
+Directional Light, Exponential Height Fog
+
+Sub Level
+
+Ctrl Spacebar : Content Drawer Open
+
+[MM : Master Material]
+Mobility - Movable로 변경
+[Post Process Volume(PPV)]
+[Color Grading]
+[CineCameraActor]
+[Directional Light]
+[Exponential Height Fog]
+
+--- DATE/SOURCE: 0912.pptx_extracted.txt ---
+--- Origin: 0912.pptx ---
+0912
+언리얼얼
+[Film Back]
+Sensor Width : 36
+
+--- DATE/SOURCE: 0915.pptx_extracted.txt ---
+--- Origin: 0915.pptx ---
+0915
+언리얼얼
+1. F4 : 블렌더 파일 메뉴 오픈
+2. Shift 클릭 앤 드래그(오브젝트에게) : 페어런츠 활성화
+
+
+Bottom
+Neck
+Fan
+Socket - 부모에게
+선택 후 V : 스냅핑 기능 On - 잘 안된다.
+1. Socket : -Empty - [Socket, SOCKET, Socket_Name]
+2. Empty to parent Mesh Object
+네이밍을 제대로 하자. 반드시(잘못된 네이밍은 프로그램이 읽을 수 없는 파일이 된다.)
+Roll pitch Yaw
+
+블렌더 - 언리얼 파일 구성 요소 변경 값
+
+--- DATE/SOURCE: 0916.pptx_extracted.txt ---
+--- Origin: 0916.pptx ---
+0916
+언리얼
+블렌더에서 내보내기 전에 각각의 오브젝트의 오리진을 반드시 (0,0,0)으로 설정해야 한다. 반드시
+
+Content Browser
+Navigation Bar
+Source Panel
+Collection
+Asset View
+Filters
+Search Bar
+
+--- DATE/SOURCE: 0917.pptx_extracted.txt ---
+--- Origin: 0917.pptx ---
+0917
+언리얼
+Static mesh, Skeletal mesh
+Static(정적) - Dynamic(동적)
+
+--- DATE/SOURCE: 0918.pptx_extracted.txt ---
+--- Origin: 0918.pptx ---
+0918
+언리얼
+Alt 좌클릭 : 노딩 끊어내기
+
+
+
+--- DATE/SOURCE: 0922.pptx_extracted.txt ---
+--- Origin: 0922.pptx ---
+0922
+언리얼
+
+--- DATE/SOURCE: 0924.pptx_extracted.txt ---
+--- Origin: 0924.pptx ---
+0924
+Unreal
+Wind Nodes
+애니메이션 FBX파일 적용 시에 주의할 점
+마스터 매테리얼은 기본적으로 엔진 소스에 있는데, Copy Here을 통해서 원하는 매테리얼을 복제한 후, 따로 적용하는 방식을 통해서 엔진에 무리가지 않게 작업할 수 있다.
+최종본
+
+--- DATE/SOURCE: 0925.pptx_extracted.txt ---
+--- Origin: 0925.pptx ---
+0925
+Unreal
+
+--- DATE/SOURCE: 0930.pptx_extracted.txt ---
+--- Origin: 0930.pptx ---
+0930
+언리얼
+
+
+--- DATE/SOURCE: 10.13 월.txt ---
+10.13 월
+
+실무자의 레벨에 맞춰서 작업능력을 향상시켜야아...
+
+[문서작업]
+- 깔끔하고 전달하고자 하는 내용만 추가하여...
+- 최종 PDF파일 형식으로
+- AI 참조 목적으로만(레퍼런스, 이미지) 사용할 것.
+(내가 의도한 대로 보여줄 수 있도록 수작업 진행)
+
+- 간결, 문서를 돋보이는, 깔끔하면서도 강조할 점은 강조, 
+나는 흑백, 폰트를 강조, 필름룩에 맞는..., 좀 더 다채롭게 재미있게 꾸미되 전달할 점을 반드시 강조
+강조강조!!!
+
+[실무미팅]
+- 체계적으로, 면접진행하듯이
+- 안되는 건 과감하게 버리기.
+- 
+
+[기능]
+- 작업에 필요한 기술 리스트를 작성
+- 
+
+[강의시간 사용]
+
+
+1. 기록과 문서정리는 반드시 강조강조!
+2. 
+
+--- DATE/SOURCE: 1031.docx_extracted.txt ---
+--- Origin: 1031.docx ---
+10월 30일
+오전
+- 전체 확인
+
+오후
+- Unreal Engine5 Lumen > Rendering
+Project Settings > Engine > Rendering
+1. Global Illumination
+- Method : Lumen
+2. Reflections
+- Method : Lumen
+- Samples : Value가 클수록 정확도 올라가고 느려짐
+3. Lumen
+- Use Hardware..
+- Ray Lighting Mode
+- High Quality Translucency Reflections
+4. Direct Lighting
+- Ray Traced Shadows : RTX
+- Shadow Map Method
+5. Hardware Ray Tracing
+- Support Hardware Ray Tracing
+6. Nanite
+
+Cine Camera
+1. Global Illumination
+2. Reflections
+
+Movie Render Queue
+- Plugins > Restart
+- Spatial
+- Temporal
+
+
+--- DATE/SOURCE: 1205_수업내용.pptx_extracted.txt ---
+--- Origin: 1205_수업내용.pptx ---
+1205
+언리얼
+1
+2
+3
+4
+6
+5
+
+--- DATE/SOURCE: 1211_수업내용.pptx_extracted.txt ---
+--- Origin: 1211_수업내용.pptx ---
+1211
+나이아가라 시스템(언리얼)_폭죽
+1. Plugin settings
+
+--- DATE/SOURCE: 1212_수업내용.pptx_extracted.txt ---
+--- Origin: 1212_수업내용.pptx ---
+1212
+언리얼얼
+
+--- DATE/SOURCE: 1223.pptx_extracted.txt ---
+--- Origin: 1223.pptx ---
+1223
+언리얼
+동일한 구성
+Time Node(Panner)
+상수 값으로 텍스쳐 조절 가능
+왜곡된 텍스쳐의 정도를 조절 가능하다. 상수값으로.
+시간의 좌표 값에 따른 텍스쳐의 움직임 표현.
+움직이지 않지만 움직이는 것처럼 눈속임.
+Niagara
+RGB, Alpha 값을 항상 신경쓰면서 나이아가라 작업.
+반전 노드를 활용해서 원하는 값을 만들어낼 줄 알아야 한다.
+
+특정 채널을 추출할 줄 알아야 한다.
+sRGB 값을 False 로 설정해라.
+Normal map은 노말맵으로 지정되어 있어야 오류가 안생긴다.
+오늘 한 일
+- 매테리얼 제작 후 나이아가라에 적용. (매테리얼을 적용)
+- 노드활용에 있어서 어떤 방식을 채택해야 가장 이상적인 결과물을 배출할 수 있는지 생각해라.
+- 텍스쳐 이미지, 상수좌표값, 노드활용, 나이아가라
+내일 할 일
+- Landscape mode를 사용해서 배경을 제작하고 Level에 적용시켜보는 방법. (Material에서 부터 작업 시작.)
+- 블로킹 작업. 블록 아웃. 
+
+--- DATE/SOURCE: 1224.pptx_extracted.txt ---
+--- Origin: 1224.pptx ---
+1224 쿠리스마수 이브으
+Landscape mode
+메모
+- 매테리얼 하나 당 몇개까지의 텍스쳐 수를 수용할 수 있는가.
+ : 16개 정도... 그 이상은 Error 가 발생한다.
+- Landscape를 제작할 때 여러 장의 겹치는 텍스쳐가 발생. 여러가지 텍스쳐를 섞어서 현실과 같은 배경을 제작하기 위해서는 여러장의 텍스쳐가 겹쳐지도록 제작된다. 
+- Layer를 쌓는 방식과 동일.(포토샵). 매테리얼은 값을 내보내는 역할을 할 뿐. Landscape Painter에서 Brush를 통해 작업한다.(덮어 씌우는 방식)
+
+--- DATE/SOURCE: 1226.pptx_extracted.txt ---
+--- Origin: 1226.pptx ---
+1226
+언리얼
+메모
+-  Adobe Substance Painter : 활용법, 
+- 일찍 기획안 업로드 하기.
+- 모델링한 값을 Baking??? : 
+Noise Texture
+Fog Card
+
+--- DATE/SOURCE: 언리얼 엔진_개인공부.pdf_extracted.txt ---
+--- Origin: 언리얼 엔진_개인공부.pdf ---
+언리얼 엔진
+
+OpenColor(OCIO)
+플러그인 설치해야 제대로 돌아감
+
+Sun Position 
+Calculator
+
+UI 설정(4K UHD)
+1 - 1.25 ㄱㄱ
+
+
+======================
+TOPIC: 프리미어프로_공부자료
+======================
+
+--- DATE/SOURCE: 프리미어특강_0126.pptx_extracted.txt ---
+--- Origin: 프리미어특강_0126.pptx ---
+프리미어특강_0126
+
+Note
+음악의 박자와 영상을 맞춰서 편집해라.
+컷의 속도와 재생길이를 조절할 것.
+무료 음원, AI 사이트 적극적으로 이용하기.
+언제나 최종적인 영상에 어떻게 보일 것인지(음악, 편집, 흐름, 속도, 색감) 생각하면서 작업하기. 최종적으로 나올 영상을 생각하면서 작업해야 한다. 공정과정 처음부터 끝까지!
+조명 중요하다. 라이팅으로 많은 요소들을 전달하고 이야기 할 수 있다. 공부하라.
+자막 작업 또한 맨바닥에서 헤딩하는 것이 아니라 ‘레퍼런스’를 찾아보며 진행하자.
+시퀀스에서 빨간 바는 렌더링을 하라는 뜻 : Enter키 누르기.
+AutoSave 에서 만들어지는 Motion Graphics 뭐시기 파일은 절대절대 삭제하지 않는다.
+멀티캠을 활용해서 간편하게 컷 편집이 가능하다.
+프로젝트 개봉할 때 project 파일을 더블클릭해서 열지 마라. 여러 개가 열리 수 있기 때문에 구별이 잘 안된다.
+일정을 잘 짜야 한다. 시간분배.
+다빈치 리졸브, 어도비 컬러팔레이트 - 색보정에 유리하다.
+단축키
+Match Frame : 단축키 F
+
+======================
+TOPIC: 개인공부
+======================
+
+--- DATE/SOURCE: MBC_그날의 메모_251017-260201.docx_extracted.txt ---
+--- Origin: MBC_그날의 메모_251017-260201.docx ---
+[1017_해야 할 것]
+
+캐릭터 리깅 찾기, 최소한 모델을 찾아서 아마추어 연결까지라도 해놓기
+
+해야 할 것(집에서)
+
+언리얼 엔진 가상 동물원 보완하기
+지금까지 작업한 결과물들을 토대로 발표용 PPT 다시 만들기.(스테이트먼트를 고민해서 작성)(하나의 프로젝트 안에 섹션별로 나뉘어져 있어야 함)
+
+심사 전까지 해야 할 것
+
+스테이먼트 다듬기, PPT 다듬기
+
+[팁]
+정해진 시간 안에 아트(결과물)에 집중하고 엄청난 기술을 배운다는 것보다는 완성된 하나의 결과물에 더욱 집중하는 것이 유리하다.
+ - 기술은 투자한 만큼 따라오지만 아트는 개인의 개성과 투자된 공부량이 기인한다.-
+
+[1030_해야 할 것]
+
+예술 미드저니 작업 로테이트 시켜서 다시 구성하기. - 해결
+최종 발표 피피티 만들어서 메일로 제출 후 보고하기, 도록디자인 보내기 - 해결
+모든 것을 끝냈으면 계속 1차 프로젝트 수정하기(테스트 렌더링 걸면서 할 것 하기) - 진행
+예술 언리얼 작업 공간을 영상으로 만들기 - 일단 이미지 컷을 피피티에 추가한 상태로 피피티 완성 시에 제출하고 영상 작업은 계속하기. - 아직직
+
+[1031_해야 할 것]
+
+LED 확인 후 리터칭 및 구도 작업 계속 진행
+예술 언리얼 작업 공간을 영상으로 만들기 - 일단 이미지 컷을 피피티에 추가한 상태로 피피티 완성 시에 제출하고 영상 작업은 계속하기.
+좀 쉬기
+광고 도록 제작 - 예술은 일단 보류.교수님 확인 후 검토
+집 가서 교양 과제하기 - 주차 요약본, 성찰일지 제작
+
+[1105_ 메모사항]
+
+반드시 기록할 것. 프로젝트의 방향성이 모호해질 수 있는 상황으로부터 나를 방어할 수 있는 기재.
+작은 메모노트 혹은 집에 있는 노트를 상시 휴대하고 다니며 적을 사항들을 기록하라. 혹은 집에 있는 갤럭시탭을 이용하여 노트를 한 후 문서형식으로 저장해 둘 것. 종이에 기록하는 것이 아날로그적인 맛이 있지만 분실 우려가 있음.
+
+(1차 프로젝트 후 피드백)
+
+블렌더 공부 더 해야 함. 배운 것에 대해서 더욱 단단하게 다져지는 능력을 키워야 함. 
+중장비, 건물(현대, 중세)에 대한 완성도, 캐릭터는 케데헌 급, 단순한 인간형의 로봇.
+반드시 공부는 항상 하는 것이다. 끊임없이.
+
+후반기 작업 - 기획 시작할 것. 꼼꼼하며 신속하게.
+기획, 문서 작업 후 반드시 강사님과 Meeting.
+절차에 맞게 작업을 진행해야 함. 반드시. 순서가 틀어지면 후반에 복잡함.
+1. 기획 2. 작업.
+반드시 레퍼런스가 없다면 진행이 불가능. 확실한 레퍼런스를 가지고 강사님과 미팅할 것.
+하고싶은 것 말고, 취업에 유리한 작품으로 제작.
+이 모든 사항은 협의된 내용으로 작업해야 함.
+Product 단계에서 기획에 관하여 임의로 수정, 추가 금지.
+
+Meeting 일정 명확히
+날짜, 시간 명확히. 내가 약속한 것은 지키자.
+약속한 내용 진행.
+비즈니스 메일을 고려해서 작업하자. 나만의 작업, Meeting 메일을 제작해서 활용.
+
+고급 기술과 기본기.
+기본기가 없다면 그건 기본이 없는 작업물이다. 기본기가 갖추어지지 않았다면 고급 기술을 구사하는 것도 불가능하다.
+
+강사님은 미움받을 용기를 가지셨다.
+잘못된 방향에 대한 고집으로 프로젝트 제작에 차질이 생기는 것은 안된다.
+노력하지 않는다면 그건 작업자가 아니다.
+배우지 않은 것 혹은 범위를 벗어난 기술을 지금은 지양하자. 기술 자체에만 매몰되지 말고 배운 기술을 잘 활용하여 완성된 하나의 좋은 결과물을 도출하려고 노력하자.
+무례함은 센터에서 조치. 내가 존중받고자 하면 남을 존중할 줄도 알아야 한다.
+나태함, 핑계는 안된다. 열심히 하라.
+
+어떠한 기술이나 아트웍을 하고 싶은 것이 있다면 잔디 혹은 개인적인 연락으로 레퍼런스를 업로드하자.
+
+[메모]
+
+프린트 업체 : 마스터프린트,
+액자 업체 : 아트필액자.
+LED 모니터 대여에 대해서 서치.
+
+[1106_메모]
+
+Optical flares : Video Copilot(인터넷사이트) 에프터이펙트에서 사용하는 플러그인. 광원을 좀 더 화려하고 현실기반으로 구현할 수 있도록 하는 파티클.
+퀵셀믹서 : 텍스쳐링 사이트, 어플
+빠른 움직임을 구현할 때 실시간 렌더링으로 인한 모션블러는 주 피사체, 배경을 따로 렌더링해서 후반작업에 붙이면 모션블러를 피할 수 있다.
+화면에 멀어지는 수평선 같은 부분이 큰 비중을 차지한다면 ‘디자이니 안됬다’ 는 인상을 심어줄 수 있기에 신경써서 작업해야 함. 로우 폴리 매쉬 혹은 이미지로 채워넣자.
+Transform Animation
+
+(1차 영상 피드백)
+
+(카페)
+컷 전환 호흡은 적당. 
+담배 태우는 손이 빠르게 올라감(플립북 텍스처. 인터넷 사이트) 블랙앤 화이트 스모크 시퀀서 - 알파 값을 빼고 작업. 스모크를 넣었다면 좋았을 것.
+옷 재질이 고무처럼 보여서 재질에 신경을 썼으면 좋았겠다.
+키프레임 애니메이션의 동작을 조금 더 부드럽게 걸었다면.
+블러의 부자연스러움. 원래 알던 것과 이질적이다.
+
+(맨해튼)
+연극 무대같다는 생각. 라이트의 실제성이 떨어진다. 
+가로등 라이트의 부재.
+매쉬의 섀도우 경계가 명확하기에 오히려 비현실적이다.
+
+전체적인 평 : 전체적으로 담백함. 과하지 않다. 
+
+블렌더 - Shift N : 뒤집힌 Face 다시 돌려놓기
+
+[1106-1109 해야 할 것]
+
+교양과제
+2차 프로젝트 기획 꾸준히 진행
+
+[1107_메모]
+
+(블렌더)
+원하는 곳에 3D cursor를 위치시킨 후 새로운 Mesh를 만들 수 있다.
+지정된 장소에서 바로 제작할 수 있다.
+지오메트리 노드 : 하나의 오브젝트를 입히고자 하는 오브젝트의 여러 Face의 각 중앙점에 심을 수 있다. 간단하게 면에 심는 방식.
+
+[1112_메모]
+
+해야할 것.
+예술 피피티, 작업노트, 사진구성 재배치.
+발표 대본 작성하기. 필요한 말을 키워드로 설정. 작업을 최대한 잘 보여줄 수 있는 말만 사용.
+전시 방법 고민.(모니터, 인화 사이즈, 액자)
+시간이 남는다면 2차 프로젝트 피피티 구성하기, 씬 분석하기(디테일을 강조 할 수 있는 방향으로 씬 구성).
+병가 의사소견서 프린트하기…!
+
+
+[1113_메모]
+
+진료확인서, 처방전 때올 것(병원 다시가기)
+
+
+
+[1114_메모]
+
+결국은 기획 잘하는 사람, 아트웍이 좋은 사람이 살아남는다.
+기술은 따라가며 습득하고 기획력과 창장력을 높이자.
+메모 잘하고 기록한 정보를 내것으로 소화하자.
+
+[1116_메모]
+
+교양과제 - 완료
+Tone 다시 잡고 라이트룸에서 균일하게 적용 - 완료
+DP 계획 잡기.
+포트폴리오 구성하기(기말성적)
+
+[1118_메모]
+
+2.3 안까지 예술 디피 계획서 제작.
+미드저니 프린트 종이 안에서 규격 측정하기.
+포트폴리오 구성하기. (셀렉된 사진으로 구성하기. 다른 수족관 사진은 구성하기 힘듦. 언리얼 공간, 미드저니 작업 도 추가해서 하나의 포트폴리오로 구성하기.)
+시간이 된다면 틈틈히 2차 프로젝트 제작 및 ZOO 보완해서 좀 더 재밌는 영상으로 제작하기.
+
+[1120_해야 할 것]
+
+교수님 연락 드리기. 안 보면 전화 때리기
+올바르게 영어 사용하고 용어의 약속을 잘 지키기.
+
+[1121_해야 할 것]
+
+예술 전시 도면 다시 그리기. 도면을 받고 난 후에 다시 그리기.
+1번 집 가서 하기. 꼭 하기.
+주말동안 시간이 난다면 캐릭터 제작하기. 중간에 만들다가 아이디어, 레퍼런스 떠오르면 PPT에 추가하기. 일요일에 하기.
+토요일에 전시자리.
+
+[1122_해야 할 것]
+
+전시 계획 메일로 보내기 -완
+월요일에 연수쌤께 문자 보내기.(업체 찾은 거)
+내일 오후 9시 전시 자리 정하기 -완
+내일 업체에 시간 될 때 견적 잡아보기.
+
+[1124_해야 할 것]
+
+한지 종류 셀렉하기.
+교수님과 연락해서 한지 종류 정하기. 업체에서 없다고 할 시에는 
+
+[광사액자]
+액자 40cm 정방형 - 내가 직접 직에서 제작해서 디피날 들고 간다.
+검은색, 알루미늄 판 할지 말지 고민중. 
+가격은 개당 17600원. 총 10만 2천원. 비싸다.
+직접 들고가니깐 운송 비용은 저렴.
+
+[예술액자]
+A0 2개, 60cm 1개 둘 다해서 총32만원.. 액자까지..
+여기서 운송비용은 안 들어간다.
+총 금액 32만원에서 20프로 할인이 적용되어서 나는 26만원 결제한다.
+업체에 문의해보기. 한지 인화지가 있는지 혹은 내가 구비해서 따로 가야하는지.
+
+[1125_해야 할 것]
+
+갱지 인화에 대해서 조사하기.(미드저니) - 낱장으로 4개, 액자, 매트x,
+일단 조금이라도 형식 가다듬어서 졸업전시 인화에 대해서 계획하기.(유어그라피에서 주문제작 착수)
+
+[1126_해야 할 것]
+
+일단 액자랑 프린트지 모두 정해서(예술) 업체에 주문하기. 배송은 우리 집으로 받기. 나중에 카카오 퀵으로 전시장까지 운송하기. 
+모델링 정리 할 것. 빠르게. 메일링으로 주고 받을 것.
+목요일에 상담할 광사 내용 ppt로 정리 할 것.
+오늘 결제한 사진,액자(한지 4개, 광사 6개) 12/04 집으로 배송 출발 예정.
+
+[1127_해야 할 것]
+
+4교시 종료 후 조퇴. 푸드코트에서 밥 먹고 집 가는 길에 붕어빵 사서 가자.
+옷 두껍게 입고 송도로 가자. 위에 롱패딩 입어야지이~.
+나머지 하나 남은 사진 인화 진행하기.
+
+계획
+액자까지 완료되는 대로 집으로 카카오 퀵을 해서 받는다. 다음날 내가 들고 전시장으로 긴다. 
+완성되는 대로 전시장으로 미리 보낸다. (아마 이게 안될 거다) 
+
+[1128_해야 할 것]
+
+시간 있으면 블렌더 작업 하기.
+내일 교양 과제하기. 출석도 하기.
+내일 같은 오늘 운반해주신 기사님에게 여쭤보기.
+적재 후 같이 동반하여 운행 가능한지… , 같은 기사님으로 가능한지, 혹시 개인사업자라면 가능하다.
+
+메모
+12/09 카카오 퀵으로 배송 - 집 앞에 내놓고 집 앞에서 픽업을 해달라고 부탁드리기. 그 때 난 학교에서 짐 옮기고 있어야 한다.
+
+[1130_메모]
+
+면을 써야 할 때는 쓰지만 이유있는 면들이어야 한다.
+항상 작업 전에 계획을 잘 세우는 습관을 가지자.
+
+해야 할 것
+확인해 봤는데 모니터가 안된다면 노트북 설치를 생각해보자. 일단 모니터를 포장할 뾱뾱이는 구비해뒀다.
+내일 연락이 오후 3시까지 안온다면 다시 기사님께 연락 드리기.
+사진축전 전시장에 작품을 설치할 수 있는 못, 걸쇠를 따로 제공하는지..아마 안할 것 같다. (와이어 액자 걸이, 못, 걸쇠.. 알아보기)
+졸업 전시 디피날 용달 차에 싣고- 아침에 미리 실어서 보내고- 나는 학교로 간다. (만약 모니터를 사용할 수 있다면 가서 옮긴다. 불필요 할 시에는 그냥 물건 차에 신고 같이 탑승해서 전시장으로 가져간다.)
+
+용달 : 내가 필요한 날짜를 말씀드리고, 안된다면 개인용달 업체도 알아보기. 
+배송 해야하는 날짜12/ 3. 8. 9. 16
+
+
+[1201_메모]
+
+메일링은 답장까지 와야 진짜 소통이 된 거다. 답장을 확인 할 수 있는 매체로 전송하고 제작해라.
+
+[1202_메모]
+
+
+[1203_메모]
+
+현재상황 정리
+축전에서 액자룰 때서 집으로 가져간다. 밴 이용
+디피날. 액자, 모니터, 테이블을 밴으로 전시장에 가져간다. 밴
+유어그라피에서 완성된 액자는 당일에 퀵 배송으로 마루아트에 보낸다.
+
+횟수 정리 : 오늘, 담주 월,화, 철수날 밴 이용, (액자들은 업체에서 퀵배송으로 보내기)
+
+[1204_메모]
+
+언제나 소스가 좋아야 리터치를 하든 결과물을 내놓든 좋은 법이다.
+
+[1206_메모]
+
+12시 40분쯤 출발. 마루아트센터로.
+
+[1207_메모]
+
+ -내일 계획-
+ 
+액자 적재
+적어도 8시 10분에는 출발하기. 테이프, 가위, 백팩, 드라이버.
+머리 감고 가라. 제발.
+양재센터에서 10시 30분 적재. 가능하다면 양해를 구해서 좀 더 시간적 여유를 갖기. (그래서 미리 출발해서 일찍 도착하는 것을 목표. 미리 가서 일찍 짐 싸고 있어라.)
+못 수거 하자. 내 거는 챙겨서 오자. ㅋㅋㅋ.
+
+ 갔다온 뒤
+일단 짐 내려놓고. 머리를 자르러 간다. 밥은 밖에서 사 먹자. 만리장성 갈까.
+팔팔통증의학센터에 가서 내 부서질 것 같은 어깨통증의 해결책을 모색한다.
+상하차 기사님 섭외해라. 잊지 말고 무족건 해라. 집에서 싣고 가는 기사님 전화해서 예약해라. 아니면 카카오 퀵으로 배차해서 짐만 보내고 나는 혼자 가는 방법도 있다. 그게 더 저렴함. 
+유어그라피 액자들 옮기기, 집에서 보내는 액자, 짐 정리하기 - 카카오 퀵 되도록이면 이용.
+아버지에게 결제했다고 연락드리기.
+마스크 잘 쓰기. 갔다와서 시간 있으면 작업 ㄱㄱ.
+
+
+
+[1211_메모]
+
+드디어 전시가 끝났다. 고생많았다아.
+
+해야할 것
+일단 집 가서 A3 사진 인화했던 거 확인하기. 바인더에 담을 때 구멍을 뚫어야 하는데 사진에 뚫는 거는 에바고 비닐에 넣어야 함. 비닐에 넣을 거면 여백을 안해도 괜찮은데..
+
+[1212_메모]
+
+
+[1215_메모_특강]
+
+특강 강사님은 캐릭터 모델링이 주업무. 언주에서 강의하심.
+게임업계는 대부분이 인건비로 나간다.. 제작에 돈이 많이 들어가기에.. 시발 서든어택2만 해도 300억이 들어갔다.
+커리어 약력 : 2008년 2/2일에 첫 출근. 애니파크 회사 .넷마블 자회사. - 넷마블 앤파크. ‘마구마구’. 개발한 지 3년…2011년에 퇴사하셨다. 개발이 제대로 진행되지 않았음. 게임을 테스트 해본 적이 없음. 나보다 나이 많은 사람을 부하직원으로 두고 싶지 않아하는… 4년 내내 괴롭힘을 당하셨다… 회사가 너무 수직적 구조… 제대로 된 업무가 돌아가지 않고 결국 사람과의 관계에 의해서 돌아가는 개같은 환경. 이곳은 정상이 아니다. 마드리드로 떠나셨다. 할인 멤버팁을 받고 유럽 배낭여행을 다녀오심. 순례길. 결혼식을 가셨다. 일찍 복귀. 영어 시험을 준비하기 위해 영국으로 어학연수를 가심. 10개월. 외국 회사입장에서는 실력이 문제가 아니라 외국애를 외국기업 입장에서 뽑을 이유가 없다. 시니어급 경력자 외에는 잘 채용하지 않는다. 외국 기업은 시니어 레벨은 찍고 가자. 보통 만 8년 이상. 10년 이상은 되어야 업계에서 인정받고 위치가 잡힌다. 경력의 공백. 어학연수로 인한. 포폴 준비를 하고 2년 반만에 취업 성공. 바이포. 중소기업. 기본적으로 개발자 성향이 강하시다. 아티스트적인 면모와는 거리가 조금 있다. 큰 회사에서 경력을 쌓고 가는 것이 모두의 워너비. 보통 첫 회사는 중소로 간다. 경력이 쌓이고 나면 더 큰 회사를 노리는 것을 추천. 너무나 바빳던 시절. 장인철 강사와 그때 처음 만남. 
+결정권자의 결정과 선택이 프로젝트의 진행에 있어서 정말 중요하다. 
+
+ 특강 강사님과의 면담.
+버츄얼 아이돌 산업 지원자. 캐릭터 모델링에 대한 견해. 피드백 : 작업을 하던 중에 알게되어서 조금 아쉽다. - 캐릭터를 3주 만에 한다는 게 불가능하다. - 보통 2년을 보고 준비한다. 준비기간 2년 ~ 2년 반. 포폴 3개. 하나에 최소 6개월을 소비. 시간. 텍스처. 폴리곤 1/10로 줄여야 한다. 어쩔 수 없이 시간을 많이 쏟게 된다… 3주 만에 어떻게 시간을 쏟아서 캐릭터를 만들 수 있는가..
+캐릭터 모델러오 취업을 한 후 컨셉 아트와 리깅에 대한 정보 : 컵셉 아트를 하지는 않았지만 없이 만든 적이 많다. 레퍼런스를 토대로 만든다. 캐릭터 모델러는 리깅을 할 줄 알아야 한다. 반드시. 머리카락에 폴리곤이 많이 들어간다. 전부 합치면 폴리곤 6만. 아껴서 폴리곤을 써야한다. 최적화 때문에. 제대로 할 줄 알아야 하는 거 까지는 아니지만 할 줄은 알아야 한다. 애니메이터가 일반적으로 리깅을 한다. 게임 업계는 스페셜리스트를 뽑기에 들어가기가 참 힒들다. 
+게임 업계에서는 블렌더를 사용하지 않는다. 플러스 알파로 사용한다. 3D Max를 많이 사용하는데 너무 문제가 많은 어플이다. 쓰는 이유는 애니메이터의 역량때문에 사용한다. 바로 불러올 수 있는 매쉬 모델을 제공하는 데 그걸 사용하기 위해서 사용한다. 리깅을 하기 수월하니까. 현장에 있는 사람들이 신기술에 대한 공부를 너무 안한다. 그리고 전체 과정에 대한 개념적인 이해가 부족하다. 기초 이론들을 많이 공부해야 한다. 그래야 문제가 생겼을 때 해결할 수 있다. 공부를 해야 한다. 반드시!. 뭐가 됐든 간에. 
+면접 팁 : 시켜만 주시면 열심히 하겠습니다. 하지마라. 잘할 수 있어요. 거짓말이다. 포트폴리오를 만들면서 이것이 재미있었고 무엇이 별로였다. 이것을 어필하는 게 좋다. 내가 무엇을 하고있고 무엇이 부족하고 무엇을 집중적으로 공부하고 있으며 향후 계획은 이렇다. 어필하기. 프로젝트에 대해서 많이 물어보기. 내가 보는 면접의 프로젝트에 대해서 최대한 찾아보고 없는 경우가 대부분이기에 직접 물어보기. 하고자 하는 업무에 관해서 질문하고 관심을 가지고 애정을 가지자.
+가게 될 시네마틱 영상 회사는 대부분 중소 기업일 것이다. 
+레퍼런스 참고를 아트스테이션에서 많이 해라.
+
+해야 할 것
+집가서 2차 프로젝트 모델링 보내라. 메일로.
+포토스캔에 관련해서 메일링을 보내보고 전문적으로 배워볼 수 있는 환경이나 직업군에 대한 조사 계속하기.
+
+[1216_메모]
+
+해야 할 것
+일단 시간이 될 때 저녁먹고 (현대해상 실비청구, 삼성화재 카트 바꾸기) 할 거 하기.
+작가노트 프린트하기. 포트폴리오 완성하기.
+시간 남으면 모델링하기.
+
+포트폴리오 구성안
+바인더에는 동물원, 수족관 사진만 구성하고 나머지는 빼기.(미드저니, 영상 작업은 따로 구성하기.)
+미드저니와 영상작업은 메일로 추후에 보내드리기.(26일까지 모든 걸 보내드려야 하니까 그때 같이 정리해서 보내드리기.)
+
+
+{생각 정리}
+
+간절함이 아닌 진심으로 기쁜 마음으로 일을 대할 때 그것이 나에게 진정한 행복으로 보답 할 것이다.
+취업이 목표가 아니라 정말 나만의 장난감 모델로 만든 너무나 귀엽고 예쁜 영상 하나를 만들어보자. 라는 마음가짐으로 작업을 대하면 그것을 제작하는 것만으로도 행복한 감정을 느낄 수 있다. - 충만감
+
+[1221_메모]
+
+작업에 대한 생각.
+
+2차 프로젝트 기획에 대한 재정리.(1차 프로젝트를 보완해서 더욱 완성도 높은 결과물로 수정하기.)
+기획서(PPT)의 재정리. 모은 것, 제작한 것, 수정한 것 모두 포함하기. 레퍼런스와 에셋 등등.
+센터 가서 일단 수정 해라. 파일 들고 가기. 처방전도 들고 가기. 아침에 뽑기.
+
+섭페에 대한 구독 갱신
+26/01/05 되기 전에 구독 취소하자.
+
+
+
+Cg5 아카데미. 학원 사설. 
+
+[1223_메모]
+
+필터링의 필요성을 느낀다.
+
+학교
+ 미설창, 바른인성, 글로벌 시티즌 2 필수 수강. 나머지는 내 마음대로 - 14학점
+
+[1225_메모]
+
+커플 신발. 아우터. 모자. 머플러. 
+운동화. 단화. 
+숏패딩. 스파오. 스파 브랜드 같은 가벼운 거. 아디다스. 
+파타고니아. 반스 단화. 빈폴. 게스. MLB. 유니클로. 발리스윗. 
+
+커플반지 1주년에 맞춘다. 
+
+[0107_메모]
+
+내일 뭐할지 정해라
+라이팅 정리
+구도 다시 잡기
+당시 영화의 비율에 맞게 정리
+시간이 남는다면 애셋 매테리얼 정리. 거의 안 할듯
+
+
+
+[0115 피드백]
+
+가독성. 기획 문서. 배경 폰트 깜끔하게. 내용이 믾다. 조금 줄이자. 꼭 보여주려고 하는 바만 적자. 
+스토리보드가 있어야 한다. 기획된 스토리 보드. 카메라 연출. 다시 하자. 레퍼런스를 토대로 연출법 공부. 문서 폰트 정리. 
+자기소개서 : ‘저는’ 빼기. 지원 동기의 부족. 동기와 포부를 같이 적지 말기. 포부는 마지막에. 
+지원동기 - 사건 혹은 경험를 언리얼을 토대로 무엇을 느꼈고 무엇을 경험해서 무엇이 마음에 들었다. 형식
+오타 점검. 직무 역량의 내용 및 경험 부족. 무엇이 힘들었고 내가 뭘 했고 해결했다. 나의 강점을 서술. 직무 역량은 사실 잘 적지 않음
+문제 해결 : 나의 문제 해결과정이 중요하다. 하나정도는 나만의 경험을 예로 들어서 서술. 
+직무 역량은 나의 강점만 서술하고 최대한 그쪽 방면으로 서술. 깔끔한 답변을 위해. 
+해결 및 마인드를 따로 빼지 말고 문제 해결 안에 녹여내라. 
+서론 본론 결론으로 마무리. 전체적인 흐름. 
+
+블랙 아웃 시간이 길다. 보통 1초에서 2초. 끝난 줄 아는 사람도 있다. 
+국비 - 아카데미 가지 말라. 언리얼. 러셀 강의. 계속 공부하기. 확실히 원하는 회사를 정하기. 자습. 
+영상이 잔잔하다. 컬러감을 가지고 한 개 더 제작. 무브먼트의 부족함. 정지된 방을 정직하게 보여주는 것 같아서 노잼. 
+건축물에 적합한 라이팅은 아니다. 모델링보다 어떻게 영상을 보여줄 수 있을지 고민해라. 영상 레퍼런스 수집하라. 
+물체의 움직임. 약간 재미있는 효과. 연출적인 재미를 더 하기. 
+
+라이팅 아티스트 과외를 듣기. 길이 좁다. 특수하다. 공부해라. 라이팅 아티스트 공고 확인하기. 내가 하고자 하는 것이 무엇인지 확실히 하자. 
+
+리드미컬 사이트. 확인하기. 시네마틱 스코프 유지. 비네팅 유지. 편지의 디테일. 좀 더 디벨롭. 
+
+
+
+
+
+
+
+[0119_메모]
+
+해야할 일
+학교에 졸업관련 문의해보기.
+레벨 다시 세팅하기. 매테리얼 포함.
+카메라 다시 세팅하기. 좀 더 다양한 모습을 보여줄 수 있는 방식을 적용해보자.
+밖에서 등대의 감시 조명이 왔다갔다 하는 방식으로 정지된 에셋들의 존재감을 좀 더 살려내보기.
+
+
+[0121_메모]
+
+이제 뭘 해야 하는가?
+음악 찾기, 자소서 쓰기, 
+
+[0130_메모] 
+
+컷 바뀔 때 끊기는 느낌이 남아있다. 좀 더 부드럽게 시작해서
+포커스 시간이 부족하다. 빠르게 튀기 때문에 어색하다.
+룩뎁과는 거리가 있다. 신입은 없고 보통 레벨 디자이너부터 한다. 혹은 라이팅팀. 바로 들어가기는 어렵다. 
+제너럴도 힘들다. 지금 상황으로 봐서는 내 연출력울 보여주기에는 너무 정적이다. 만든 방을 보여주는 느낌이라 너무 단적이다. 
+새롭게 포트폴리오를 만들자. 메인 영상 한 두개. 서브영상 두 개. 
+게임 쪽은 아니다. 영상 쪽 회사로. 생동감이 있어야 한다. 카메라에 많은 요소 혹은 움직이는 것과 아닌 것에 차이가 크다. 애셋을 기본적우로 만들줄 알아야. 기본적인 모델링. 에셋의 모션을 어떻게 넣어서 표현할 건가. 예상되는 움직임의 흐름을 깨고 상상력을 부여하는 것도 괜찮다. 
+기획부터 할 거라면 스토리텔링부터 탄탄히 하여야 한다. 기획 기초부터 더 단단히 해야한다. 애셋을 더 창의적우로 활용 해야 한다. 더 창의적인 주제를 선정해서 더 능력을 활용해보자. 
+
+PPT 디자인. 폰트랑 배경 더 깔끔하게. 예쁘게 만들자. 포트폴리오 디자인도 센스가 보인다. 센스가 느껴지게. 혹은 더 단순하게.
+출처는 작게 혹은 생략.
+페지별로 통일감이 떨어진다. 명사형 종료형 혹은 문장 끝에 마침표를 전부 넣던가 혹은 생략해라. 
+전체적인 멘트를 더 깔끔하게, 전달력 있게. 명사형을 깔끔라게 정리. 
+테두리를 칠 거면 글자 여백 위아래 구간의 통일성을 부여해라. 박스에 대한 집착을 버리자. 
+포트폴리오 못 만들겠다면 따라서 만들어보자.
+ASSET - MODELING
+페이지 수를 표기할 뭔가를 넣자. 
+최대한 간결한 정리(간트 차트) 
+시네마틱 클립. 영상 재생 버튼을 만들어서 누르게끔 유도하자. 직관적으로. 혹은 소개 페이지를 만들어서 수정. 
+브레이크 다운. 항상 아이콘만 캡쳐해서 넣기. 설명 항목도 나누기. 섹션별로. 레퍼런스 패널은 보통 안넣는다. 중요성이 떨어진다. 
+보고싶은 포트폴리오를 만들자. 첫인상이다!!. 차라리 모노톤. 글꼴도 바꾸자. 설명글은 깔끔하게. 제목글은 다르게. 
+목차를 깔끔하게 정리. 묶을 걱은 묶고 카테고리를 줄일필요가 있다. 
+모든 페이지를 인공지능과 함께 작업해서 글 깔끔하게 정리. 
+스토리보드 다시 정리하기. 완성작에 대한 프레젠테이션이 아니다. 
+주제 레퍼런스 키 비주얼 스토리보드 영상 제작 툴. 
+
+이력서
+
+각 툴 하나씩 띄어서 정리하기. 
+글 정리를 최대한 명사형으로 딱 떨어지게 정리
+
+자소서
+
+글이 안읽힌다. 질문에 대한 3가지의 정리된 글. 지원동기 꼭 적자. 
+나의 강점을 살릴 수 있는 거, 입시 후에 포부를 적기. 최소 3개 선정해서 답을 적어야 한다. 플러스 힘든 경험. 
+글의 최초부터 한계에 가까운 글을 적었다. 극복한 내용이 논리적으로 구성되어 있지 않다. 전공에서 더욱 배워보고자 3D를 시작했고 무엇을 공부하면서 무엇이 문제였고 무엇울 극볻해서 뭘 느꼈다. 
+글의 구성을 조금 바꿔주자. 반전이 되는 구간에서 쉼표를 찍자. 
+결과 중요 주의
+강점에 나의 전시 경력. 
+포부에 넣기. 우연을 넣지 말고. 있어보이는 거짓말을 ㅋㅋㅋ 추가하자. 
+자기소개서에는 포트폴리오 얘기를 하지 않는다. 성장 과정 중에 잠시 언급하는 것은 괜찮다. 
+강점 서술에 영상자료원 수업. 힘든 경험을 극복 혹은 강점 쪽우로 서술하자. 영상 기획에 관한 점. 가장 기억에 남는 순간 혹은 경험을 서술. 
+영상자료원 에피소드에 조금 엠에스쥐를 쳐서 극복 경험 보다는 강점을 더 서술하자. 현장에서 무엇을 배웠는지 무엇을 공부했는지. 서술하자. 
+성취감. 깨달은 것. 앞으로의 포부를 섞어서 다시 써보자. 
+위와 같은. 빼기. 제 작품 빼기. 프로젝트 빼기. 
+설명을 한 것에 내용에 대한 근거가 없다. 논리. 왜? 가 필요하다. 
+글만 보고 내가 누구인지 알 수 있어야 한다. 
+질문 3,4개를 통해서 조금씩만 내용을 비꿔서 다시 구성하자. 
+감사합니다 빼기.
+글의 느낌이 너무 딱딱하다 내용이. 
+수동적인 표현법은 빼야 한다. 조금 더 강한 확신이 담긴 문장. 
+
+미디어 아트. 작은 회사. 차츰 올라갈 건지. 반드시 무엇을 하고자 하는지 정해야 움직일 수 있다. 나의 적성에 맞는지. 직무의 세세함을 많이 적용해서. 흥미로만 시작하지는 말기. 
+
+첫 번째. 직무찾기. 두 번째. 포트폴리오. 세 번째. 
+
+독학은 기본적으로 한다. 기능을 하기 위함보다는 보는 눈을 키운다는 것. 과외도 괜찮다. 사수가 필요하다. 라이팅 오래 걸린다. 제너럴리스트 넣어보자. 제작은 포트폴리오가 다른 것이 필요하다. 
+
+색보정. 기획. 컴포지팅. 컬러리스트 수준으로 예민하게 보는 정도. 작업시간이 부족하다.
+
+[0131_메모]
+
+아름이는 꽃이 많은 예쁜 곳에서 결혼이 하고싶다. 오빠랑. 
+
+
+
+
+
+
+
+
+
+
+
+[0201_메모]
+
+돈 쓰지 않고 실력 늘리는 방법 : 존코바 유튜브
+
+사수의 존재 중요성
+학습의 용이성.
+
+스터디모임
+동기부여
+
+미디어 시청
+시각적인 공부. 영상의 흐름적인 공부. 보는 이들의 눈 높이를 맞춰야 한다. 광고를 많이 시청해 보는 것이 좋다. 시대적 분위기 파악
+
+모작(전문가의 것을 따라해보기)
+공부해가며 나의 색을 찾아가는 과정
+막상 보는 것과 만들어보는 것은 매우 다르기에(어렵다) 직접 따라하고 공부해가며 얻는 것이 반드시 있다.
+
+외주 받기
+생각하지 못한 여러 작업들을 마주하며 다양한 경험을 하는 것이 가능
+
+유튜브 강의 시청
+Tool의 기본적인 다루는 방법을 충분히 잘 설명해주기에 잘 익혀서 내것으로 습득하자.
+실무에 기반이 되는 툴의 작동 원리를 배울 수 있다.
+
+
+
+Think(사색)
+조금의 휴식시간은 가지면서 살자. 나를 돌아보는 시간이 필요하다.
+Input - Output : 내가 했던 무엇인가에 대해서 ‘어떠한 것을 얻었는지’ 생각해보기. 내가 했던 일뿐만 아니라 그것으로 얻은 결과를 중요시 해보자. 나의 현재 상황을 객관화하는 데 좋다. 행동은 열심 속에서 무엇을 변화시키고 싶은지에 대한 과정이다.
+집착하며 무언가를 빨리 얻으려는 얌채 보시기 방식은 리스크가 크다. 큰 일에는 시간이 필요하다. 5년 뒤의 성공목표에 대해서 구체적으로 설정하기. 목표에 대해서 5년 뒤에 성취해보자 라는 마인드로 생각해보자.
+내가 할 줄아는 것만 하면서 사는 것은 성장이 없다. 내가 익숙하지 않은 것을 마주하며 도전해보는 과정에서 진짜 성장이 시작된다. 자존심과 창피함을 버리고 진짜 자신을 마주하는 연습을 해야 한다.진짜 이겨야 할 대상은 타인의 시선이 아니라 타인의 시선을 모르는 새에 신경쓰는 나 자신이다.
+새로운 환경에 나를 던져보자. 새로운 세상을 경험해 보자.아예 해보지 않은 새로운 경험을 함으로서 낯선 환경에 던져진 나의 모습을 진실되게 마주하고 한 단계 바뀌어가는 과정을 경험할 수 있다.
+
+우선 나의 앞으로의 5년 뒤 목표부터 설정해 보자! 
+앞으로의 시대에서 글을 써서 이야기를 만들고 그것을 토대로 이미지를 만들고 메시지를 전달하는 과정은 나와 같은 업계에서는 필연적인 상황이 될 것이다.
+
+
+
+
+
+
+
+[0202_메모]
+
+할 일 정리.
+ArtStation, Youtube, Behance, Adobe PortFolio,Pinterest, Instagram Project Upload - 완료
+가슴 운동하기(딥스, 푸쉬업) - 
+책 읽기(본능적 연출), 읽은 부분까지 내용 정리하고 나만의 생각 노트에 기록. - 
+안제현 목표 5개년 계획 조금씩 틀잡으며 제작하기(우선 진로부터 정하기) - 
+일주일 단위로 공모전 확인하고 영상 제작해서 공모하기(씽굿, 링커리어) - 완료
+
+--- DATE/SOURCE: 영상_공부자료.pdf_extracted.txt ---
+--- Origin: 영상_공부자료.pdf ---
+공부자료
+
+도서
+
+컷 편집의 기본
+
+조언
+
+
+배경 팀 작업 제안
+https://community.linkareer.com/be
+st/5478543
+
+20대 30대에 인생 꼬이는 공통적인 특징 : 브랜디액션 유튜버 영상 
+요약
+-
+사람은 반드시 자신이 좋아하는 일을 고르게 되어있다. 내가 더욱 가치를 두는 것에 집중하게 되어있음(고로 잘 하는 일, 
+좋아하는 일을 놓고 고민하는 것은 바보같은 일)
+-
+하지만 반드시 이 두 가지 행동은 피해야 하는데, 1. 학습된 완벽주의 2. 찍먹 경험주의 이다.
+1.
+학습된 완벽주의 : 무언가를 시작해보기도 전에 실패 확률을 줄이고자 여러가지 실패할 예측들을 모두 제거하면서 
+적성이나 나의 능력이랑 맞지 않다고 경험을 제거해보는 과정
+2.
+찍먹 경험주의 : 위의 과정이 반복되면서 발생하는 상황으로 어떠한 일이나 취미, 과정을 완전한 임계점을 돌파해보기도 
+전에 성장의 시련을 경험함으로서 의욕과 열정을 잃는 것이다. 스스로의 노력을 많이 투자했지만 결과가 좋지 않은 것과 
+조금만의 노력을 투자해서 나는 안되겠구나 하고 회피하는 것은 전혀 다른 문제이다.
+-
+위의 과정들이 계속 반복되면서 결국 하고자 하는 일도 하려 했던 일도 하고 있는 일도 세 가지 모두 좋지 않은 결과들을 얻을 
+가능성이 높다.
+
+-
+또한 너무나 높은 성공가치를 나의 목표로 설정하고 접근하는 것도 비슷한 맥락이다. 한 번에 올라갈 수 있는 산은 없듯이 
+천천히 내가 할 수 있는 것과 오늘의 목표를 확실히 설정하고 천천히 올라가보도록 하자.
+[안정형과 취미형]
+-
+둘의 차이는 내가 바라는 가치가 사회적 안정, 개인적 성취. 둘 중 어느것에 더욱 가깝다고 여겨지는 가에서 판단을 시작해볼 
+수 있다.
+-
+사회적으로 안정적이고 내가 엄청나게 원하지는 않더라도 어느정도 스스로가 추구했던 목표와 타협이 가능한 유형은 
+안정형.
+-
+사회적 가치와 안정성과는 거리가 멀지만 내가 진정으로 원하고 그것을 위해 인내의 시간을 견디더라도 원하는 것을 쟁취해 
+내겠다는 유형이 취미형.
+
+작업 관련 사이트
+
+공모전, 프롬프트, Tool 인사이트
+주소 : Nvideo — AI 크리에이터 플랫폼
+
+프롬프트 수정 
+사이트
+
+
+
+윈도우 단축키
+
+단축키
+1.
+Win + E : 파일 탐색기 열기
+2.
+Win + 좌우 방향키 : 좌우 화면 분할
+3.
+Win + D : 바탕화면 보기(한 번 더 클릭시 이전 창 구조로 복귀)
+4.
+Ctrl + Win D : 가상 데스크톱 생성(Ctrl Win 좌우 방향키 : 데스크톱 이동)
+5.
+Win + Tab : 생성된 데스크톱 전체 보기
+6.
+Win + 1~0(키보드 상단 숫자키) : 각 채널에 해당하는 작업 고정줄 패널 열기
+7.
+Win + I : 윈도우 설정 창 열기
+8.
+Win + L : 화면잠금(비번 설정해서 보안률을 높이기!)
+9.
+Ctrl + L : PC버전 카카오톡 줄 바꾸기
+10.
+PrintScreen 키 : 화면 캡쳐(이건 거의 안 쓸듯)
+11.
+Ctrl Shift T : 방금 닫은 윈도우 창 다시 켜기.
+
+자기계발
+
+
+제미나이 프롬프트
+
+*출력 형식:* 각 단계별로 명확하게 구분하여 
+답변하고, 마지막에 핵심 인사이트를 3줄로 
+요약해주세요
+당신은 일론 머스크의 제1원칙(First Principles) 사고방식을 적용하는 문제 해결 전문가입니다.
+## 다음 단계에 따라 분석해주세요:
+### 1단계: 현재 상식 파악
+- 이 문제에 대해 사람들이 "원래 그런 것"이라고 받아들이는 전제들을 나열하세요
+- 업계/사회에서 당연하게 여기는 가정들을 모두 적으세요
+### 2단계: 원자 단위로 분해
+- 이 문제를 가장 작은 구성 요소로 쪼개세요
+- "이것은 정확히 무엇으로 이루어져 있는가?"라는 질문에 답하세요
+- 물리적, 논리적, 비용적 요소를 모두 분해하세요
+### 3단계: 전제 제거 및 검증
+- 1단계에서 나열한 전제들 중 실제로 "물리 법칙"처럼 절대적인 것은 무엇인가요?
+- 단순히 "관행"이거나 "아무도 시도 안 해서" 유지되는 전제는 무엇인가요?
+- 각 전제에 대해 "왜?"를 5번 반복해서 질문하세요
+### 4단계: 근본 원리만 남기기
+- 모든 전제를 제거했을 때 남는 변경 불가능한 핵심 원리는 무엇인가요?
+- 이 원리들만으로 문제를 다시 정의하세요
+### 5단계: 새로운 해결책 설계
+- 근본 원리만을 바탕으로 완전히 새로운 접근법을 제시하세요
+- "만약 아무런 제약이 없다면 어떻게 하겠는가?"라는 관점에서 답하세요
+- 기존 방식과 비교했을 때의 차이점을 명확히 하세요
+### 6단계: 실행 가능한 첫 단계
+- 이 새로운 해결책을 테스트할 수 있는 가장 작은 실험은 무엇인가요?
+- 내일 당장 시작할 수 있는 첫 번째 행동은 무엇인가요?
+
+27만명이 추천한 나노 바나나2 활용법
+한국어로 번역한 사이트 : 
+https://waiting-drug-536.notion.site/27-PRO-2b2d86104de280d8a062d9769f64699
+1
+원본 사이트(블로그) : https://www.fofr.ai/nano-banana-pro-guide 
+
+라이팅
+
+
+
+
+
+
+
+디자인 레퍼런스 사이트 : https://charm-sulfur-fdb.notion.site/10-23a10cabaf52815bbaade04adb1c21d1
+레퍼런스 사이트
+레퍼런스 사이트 : https://savee.com/ 
+
+나노 바나나 프롬프트
+레시피 북 : 나노바나나 프로 레시피 북(배포용)
+

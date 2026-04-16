@@ -1,0 +1,5 @@
+--- Origin: 0917.pptx ---
+0917
+언리얼
+Static mesh, Skeletal mesh
+Static(정적) - Dynamic(동적)

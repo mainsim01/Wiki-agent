@@ -1,0 +1,30 @@
+25.08.18 월
+
+7/25 시작한 블렌더 9/12까지 블렌더 수업
+프로젝트, 언리얼 - 4주.
+10/31 - 1차 프로젝트 발표
+
+ 무료 3D 사이트
+- fists and .45s!
+- 터보스퀴드, 프리 3D, 플렉 3D, Archive 3D, 3D 웨어하우스, 3D 스카이
+
+
+
+
+[메모]
+[shader node] - 1. (seperate x,y,z) , Math, 
+                      2. Shift P : Join New Frame 
+                      3. 값 초기화 : Backspace - Enter
+                      4. Bump node는 추가적으로 적용이 가능하다. (쌓아올리기)
+                      5. Color Ramp로 여러가지 색을 섞을 수 있다. - Mix node 또한 사용 가능하다.
+                      6. 
+
+
+[팁]
+
+
+
+
+[단축키]
+1. invert node : 뒤집기
+2. cTRL l : 링크 메테리얼

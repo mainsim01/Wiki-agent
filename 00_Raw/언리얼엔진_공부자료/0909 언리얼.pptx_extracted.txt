@@ -1,0 +1,47 @@
+--- Origin: 0909 언리얼.pptx ---
+0909
+안제현 언리얼
+1. 정리 필수, 네이밍 필수
+[단축키]
+Alt [ , ] : Gizmo Scale Up, Down
+Alt Gizmo 클릭 드래그 : 똑같은 오브젝트 복사
+Alt P : Play
+Ctrl D : 원하는 오브젝트 전부 선택 후 복사
+Ctrl Y : Redo(다시하다.)
+
+
+[팁]
+- 저장은 무조건 All을 하는 것으로…(Ctrl Shift s)
+- Set Physics, 
+- Play 누른 후 F8 클릭하면 : 플레이 모드 상태에서 오브젝트의 상태를 변경 가능.
+- Content Browser / Outliner : 최대 4개까지 동시에 보면서 작업 가능.
+- Shift 좌클릭하면 폴더 안에 전부 선택하는 것은 블렌더와 동일
+- 반드시 Material 재질을 설정한 후 Apply 해라!
+- MM(Master Material) : 모든 방면에 적용되는 거대한 매테리얼을 제작하는 것.
+(Env. Light Mixer)
+1. Directional Light : 태양같은 방향성이있는 광원
+2. Exponential Height Fog : 안개개
+3. Sky Atmosphere : 대기 산란 효과
+4. Sky Light : Ambient Light(전형적인 넓은 범위의 간접광) - Sky를 캡쳐해서 Scene에 적용, Lumen Reflection / GI Quality
+5. Volumetric Cloud : 볼륨감 있는 구름 동적 생성
+(필수 요소) 
+A. Config : Game 기본 Project Setting / Engine 동작 제어 Setting들(Folder)
+B. Content : Engine / Game에 대한 Contents, Assets Package, Map등 포함
+C. Uproject : Unreal Engine Project File(File)
+(다른 폴더는 빌드 시에 재생성)
+
+- Static Mesh, Skinned Mesh, Skeletal Mesh
+
+- EV : Exposure Value
+EV100 : IOS를 100으로 고정한 상태 
+Aperture(조리개)
+Shutter Speed
+[단어]
+1. Opacue : 불투명
+어떤 파일을 보여주고 작업할 것인지 브라우저에서 선택이 가능.
+(필수 요소)
+
+- 이 3가지 폴더가 중요하다. 월드를 구성하는 핵심적인 정보가 들어있는 파일.
+다수의 오브젝트를 넣어 줄 폴더 생성 가능
+
+File - New - Window - Env. Light Mixer - 5개 전부 클릭 : 저장이 가능한 기본적인 환경구성 완료

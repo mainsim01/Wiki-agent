@@ -1,0 +1,32 @@
+--- Origin: 1031.docx ---
+10월 30일
+오전
+- 전체 확인
+
+오후
+- Unreal Engine5 Lumen > Rendering
+Project Settings > Engine > Rendering
+1. Global Illumination
+- Method : Lumen
+2. Reflections
+- Method : Lumen
+- Samples : Value가 클수록 정확도 올라가고 느려짐
+3. Lumen
+- Use Hardware..
+- Ray Lighting Mode
+- High Quality Translucency Reflections
+4. Direct Lighting
+- Ray Traced Shadows : RTX
+- Shadow Map Method
+5. Hardware Ray Tracing
+- Support Hardware Ray Tracing
+6. Nanite
+
+Cine Camera
+1. Global Illumination
+2. Reflections
+
+Movie Render Queue
+- Plugins > Restart
+- Spatial
+- Temporal

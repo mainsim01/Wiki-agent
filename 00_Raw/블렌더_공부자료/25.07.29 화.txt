@@ -1,0 +1,33 @@
+25.07.29 화
+
+Modifiy apply : edit mode에서 실재화를 적용 한다.
+subdivision surface : 각진 오브젝트를 둥글게 핀다.
+dueplicate( shift + d) : 복제
+seperate : P -  select (seperate selection) - 복사한 오브젝트를 독립적인 오브젝트로 거듭나게 도와준다.
+extrude를 하면 할 수록 faces가 데이터에 쌓인다.(부자연스러워진다.)
+
+ctrl + 1,2,3,4 : subdivision surface의 강도를 조절(오브텍트를 선택한 상황에서 실행 - edit mode 나온 상태)
+
+offset edge slide
+: even - factor( -1 증가)
+
+shade smooth : 동그란 오브젝트로
+
+source collection : Object - select - (shift D) - M + A - 작명 : 작업뷰에서 실수 시에 저장하는 용도
+
+Ctrl + Alt + Q : 화면 4분할
+Grid fill : 
+
+V : 점, 선 선택 후 기존의 점, 선과 떨어뜨리기 가능.
+
+
+texture haven  
+
+HSV
+
+File - Revert : 최종 저장 상태로 복귀
+
+Rendering : Camera, Object, Light(Environment)
+Ctrl + Alt + 0 : 카메라 안으로 들어간다.
+
+

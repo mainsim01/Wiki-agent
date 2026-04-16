@@ -1,0 +1,12 @@
+--- Origin: 0916.pptx ---
+0916
+언리얼
+블렌더에서 내보내기 전에 각각의 오브젝트의 오리진을 반드시 (0,0,0)으로 설정해야 한다. 반드시
+
+Content Browser
+Navigation Bar
+Source Panel
+Collection
+Asset View
+Filters
+Search Bar
