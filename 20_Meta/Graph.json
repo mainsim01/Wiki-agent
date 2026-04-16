@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {"id": "Blender Basics and Interface", "group": "Topics"},
+    {"id": "3D Modeling Concept", "group": "Topics"},
+    {"id": "The Learning Mindset", "group": "Topics"},
+    {"id": "Blender Study Project", "group": "Projects"},
+    {"id": "25.07.25 금.txt", "group": "Raw"}
+  ],
+  "links": [
+    {"source": "Blender Basics and Interface", "target": "3D Modeling Concept"},
+    {"source": "Blender Basics and Interface", "target": "Blender Study Project"},
+    {"source": "Blender Study Project", "target": "The Learning Mindset"},
+    {"source": "25.07.25 금.txt", "target": "Blender Basics and Interface"},
+    {"source": "25.07.25 금.txt", "target": "3D Modeling Concept"},
+    {"source": "25.07.25 금.txt", "target": "The Learning Mindset"},
+    {"source": "25.07.25 금.txt", "target": "Blender Study Project"}
+  ]
+}
